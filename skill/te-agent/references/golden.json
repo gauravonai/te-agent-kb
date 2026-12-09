@@ -1,0 +1,186 @@
+[
+ {
+  "q": "10-pos group D receptacle 1-1564514-1, chassis, 140 C, 1.5K wire 1.0 mm2 ins 2.3 (2287497-2 range 2.2-2.4 from 2026 catalogue)",
+  "housing": "1-1564514-1",
+  "app": {
+   "zone": "chassis",
+   "tmax": "140",
+   "wire": {
+    "1.5K": "1.0",
+    "2.8": "1.0"
+   },
+   "ins": {
+    "1.5K": "2.3"
+   }
+  },
+  "must": [
+   "1-1564516-1",
+   "1-1564518-1",
+   "1241380",
+   "964972-1",
+   "2287497-2",
+   "968855",
+   "1563110-1",
+   "1563111-1",
+   "2112302-1",
+   "1-1579007-1",
+   "539950-2",
+   "DT-RT1",
+   "963531-1"
+  ],
+  "must_not": [
+   "2287497-1x"
+  ],
+  "rules": [
+   "T140-SEAL"
+  ]
+ },
+ {
+  "q": "Group E 4-pos 6.3 receptacle on engine is blocked",
+  "housing": "1-1564330-1",
+  "app": {
+   "zone": "engine"
+  },
+  "must": [
+   "1-1564534-1"
+  ],
+  "rules": [
+   "ENG-63"
+  ]
+ },
+ {
+  "q": "Flanged tab 10-pos with diesel is blocked; 3 mm panel slide",
+  "housing": "1-1564518-1",
+  "app": {
+   "zone": "chassis",
+   "diesel": true,
+   "panel": "3"
+  },
+  "must": [
+   "1564562-1",
+   "2112295-1"
+  ],
+  "must_not": [
+   "1564562-2"
+  ],
+  "rules": [
+   "DIESEL"
+  ]
+ },
+ {
+  "q": "Group A 3-pos receptacle kit has caps and backshells of group A",
+  "housing": "2-1418448-1",
+  "app": {},
+  "must": [
+   "2-1703843-1",
+   "2-1670730-1",
+   "2112299-1",
+   "1670365-1",
+   "1670150-1",
+   "1241380"
+  ],
+  "rules": []
+ },
+ {
+  "q": "Group B 4-pos flangeless tab takes 2.8 tabs and tab cap",
+  "housing": "3-1703818-1",
+  "app": {},
+  "must": [
+   "3-1418390-1",
+   "962915",
+   "2112291-1",
+   "1-1579007-6"
+  ],
+  "must_not": [
+   "2112300-1"
+  ],
+  "rules": []
+ },
+ {
+  "q": "Flanged tab 10-pos 1-1564518-1, 140 C, 1.5 mm2 on tab 1.6: blocked; counterpart 1564514; 3.5 mm slide stated",
+  "housing": "1-1564518-1",
+  "app": {
+   "zone": "chassis",
+   "tmax": "140",
+   "panel": "3.5",
+   "wire": {
+    "1.5K": "1.5"
+   }
+  },
+  "must": [
+   "1-1564514-1",
+   "1564562-6",
+   "1563110-1",
+   "1563111-1",
+   "2287497-1"
+  ],
+  "must_not": [
+   "1564562-1"
+  ],
+  "rules": [
+   "TAB16-T",
+   "TAB16-WIRE"
+  ]
+ },
+ {
+  "q": "Receptacle 1-1564514-1 at 140 C must NOT get tab-side block",
+  "housing": "1-1564514-1",
+  "app": {
+   "tmax": "140",
+   "wire": {
+    "1.5K": "1.5"
+   }
+  },
+  "must": [
+   "2287497-2"
+  ],
+  "rules": [
+   "T140-SEAL"
+  ]
+ },
+ {
+  "q": "MCON 1.2 4 pos receptacle 2-2366768-1: header counterpart, MCON contacts, plugs, extraction tool",
+  "housing": "2-2366768-1",
+  "app": {
+   "wire": {
+    "MCON 1.2": "0.75"
+   }
+  },
+  "must": [
+   "2-2430011-1",
+   "1670144",
+   "1-1452424-1",
+   "1452426-1",
+   "2151037-1",
+   "5-1579021-6"
+  ],
+  "must_not": [
+   "1534594",
+   "1241380"
+  ],
+  "rules": []
+ },
+ {
+  "q": "Group E 18 pos receptacle 1-1563759-1: potential distributor and PCB headers stated",
+  "housing": "1-1563759-1",
+  "app": {},
+  "must": [
+   "1-2369516-1",
+   "1-2377481-1",
+   "1-2409486-1",
+   "1-1564526-1"
+  ],
+  "rules": []
+ },
+ {
+  "q": "Group D 10 pos receptacle: covers 1563110/1563111 stated by drawing",
+  "housing": "1-1564514-1",
+  "app": {},
+  "must": [
+   "1563110-1",
+   "1563111-1",
+   "1-2378187-1"
+  ],
+  "rules": []
+ }
+]

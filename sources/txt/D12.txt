@@ -1,0 +1,162 @@
+                                       8                                                          7                                    6                           5                               4                                                             3                                                                          2                                                                                   1
+       THIS DRAWING IS UNPUBLISHED.                        RELEASED FOR PUBLICATION               -
+                                                                                                                                                                                                                                                                                                                                                                                              REVISIONS
+                                                                 ALL RIGHTS RESERVED.
+       C   COPYRIGHT   2008           BY -
+                                                                                                                                                                                                                                                                                                                                                           P    LTR                            DESCRIPTION                                 DATE            DWN        APVD
+
+
+                                                                                                                                                                                                                                                                                                                                                                G     ECR-09-012156 (PCN E-09-012061 F. PART CHANGE)
+                                                                                                                                                                                                                                                                                                                                                                                                                 04MAR2009                                 SJ         JG
+                                                                                                                                                                                                                                                                                                                                                                G1    DETAILS SEE PCN E-10-002668                                       04FEB2010          SJ         JG
+                                                                                                                                                         MOUNTED COVER OPTIONS                                                                                                                                                                                  G2    New view added with TE logo depending on mold
+                                                                                                                                                                                                                                                                                                                                                                                                                 28NOV2017 MAH. GILC
+                                                                                                                                                    11
+                                                                                                                                                         Befestigungsmoeglichkeiten der Kappe
+
+
+
+                                                                        (57)                                                           (21.6)
+                                                                                                                                                                                                (57)                                                                      (21.6)                                                            NOTES
+                                                                                                                                                                                                                                                                                                                                            Bemerkungen
+
+                                                                                                                                                                                                                                                                                                                                                  1   TE LOGO
+                                                                                                                                                                                                                                                                                                                                                      TE Logo
+D                                                                                                                                                                                                                                                                                                                                                                                                                                                                            D
+                                                                                                                                                                                                                                                                                                                                                  2   TE ORDER-NO.
+                                                                                                                                                                                                                                                                                                                                                      TE Bestell-Nr.
+
+                                                                                                                                                                                                                                                                                                                                                  3   PRODUCTION DATE
+                   (51.4)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                      Produktionsdatum
+
+
+
+
+                                                                                                                                                                                                                                         (51.4)
+                              (39.9)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                  4   LETTER-INSERT FOR THE REVISION STATUS OF THE MOLD
+
+
+
+
+                                                                                                                                                                                                                                (39.9)
+                                                                                                                                                                                                                                                                                                                                                      Schriftsatz fuer Aenderungszustand des Werkzeuges
+                                                                                                                                                                                                                                                                                                                                                      ACTUAL STATUS: SEE TABLE
+                                                                                                                                                                                                                                                                                                                                                      Aktueller Stand: siehe Tabelle
+
+                                                                                                                                                                                                                                                                                                                                                  5   MATERIAL MARKING ACCORDING TO VDA 260
+                                                                                                                                                                                                                                                                                                                                                      Werkstoffkennzeichnung nach VDA 260
+
+                                                                                                                                                                                                                                                                                                                                                  6   BULK PACKAGING IN CORRUGATED BOX
+                                                                                                                                                                                                                                                                                                                                                      Schuettgut im Versandkarton
+
+                                                                                                                                                                                                                                                                                                                                                  7   CABLE EXIT DESIGNED FOR CORRUGATED TUBE NW 13
+                                             (17.2)                                                                                                                                                                                                                                                                                                   Kabelabgang ausgelegt fuer Wellrohr NW 13
+                                                                                                                                                                                                             (17.2)
+                                                                                                                                                                                                                                                                                                                                                  8   MALFUNCTION CAUSED BY LAQUER IS NOT COVERED
+                                                                                                                                                                                                                                                                                                                                                      BY TE WARRANTY
+                                                                                                                                                                                                                                                                                                                                                      Funktionsbeeintraechtigung durch Lackieren liegt nicht
+                                                                                                                                                                                                                                                                                                                                                      im Einfluss und Gewaehrleistungsumfang von TE
+
+                                                                                                                                                                                                                                                                                                                                                  9   WARPAGE UP TO -1.0mm FROM NOM. DIMENSION PERMITTED
+                                                                                                                                                                                                                                                                                                                                                      Verzug zulaessig bis -1.0mm vom Nennmass
+C                                                                                                                                                                                                                                                                                                                                                                                                                                                                            C
+                                                                                                                                                                                                                                                                                                                                                10    MAX. CABLE TIE WIDTH: 3.8mm
+                                                                                                                                                                                                                                                                                                                                                      max. Kabelbinderbreite: 3.8mm
+
+                                                                                                                                                                                                                                                                                                                                                11 SUITABLE FOR TAB AND RECEPTACLE HOUSING GROUP D
+                                                                                                                                                                                                                                                                                                                                                   SEE PRODUCT GROUP DRAWING 1563709
+                                                                                                                                                                                                                                                                                                                                                   Passend fuer Flachstecker- und Buchsengehaeuse der Gruppe D
+                                                                                                                                                                                                                                                                                                                                                   siehe Produktgruppenzeichnung 1563709
+                                                                          29.1 0.3 9
+
+
+
+
+                                                      16
+                                                        .2
+                                                                                                  **
+
+
+
+
+                                                             9
+                                                                                                  *
+
+
+
+
+                                                                                                              5          3         1            2           4
+
+
+
+
+B                                                                                                                                                                                                                                                                                                                                                                                                                                                                            B
+
+                                                                                                                                                                                                                                                                     G2
+                                                                                         (17.7)
+
+
+
+
+                                                                                                                                                                                                  TE LOGO RELATED TO MOLDING TOOL
+                                                                                                                                                                                                  TE Logo abhaengig von Spritzgusswerkzeug
+
+
+
+
+                                                                                        10
+                                                                                                      4 0.2
+                                                                                                                                                                         (17.6)
+
+
+
+
+A                                                                                                                                                                                                                                                                                                                                                                                                                                                                            A
+                                                                                                                                                                                  7
+                                                                                                                                                                                                                                                                                                                                            DWN                     21JUN2007
+                                                                                                                  53.9 0.3 9                        48.4 0.3 9                                                                                                                         THIS DRAWING IS A CONTROLLED DOCUMENT.
+                                                                                                                                                                                                                                                                                                                                             C. Goetz
+                                                                                                                                                                                                                                                                                                                                                                                                                           TE Connectivity
+                                                                                                                                                                                                                                                                                                                                            CHK                   22JUN2007
+                                                                                                                                                                                                                                                                                                                                             J. Granzow
+                                                                                                                               (109.2)                                                                                                                                                      DIMENSIONS:        TOLERANCES UNLESS
+                                                                                                                                                                                                                                                                                                             OTHERWISE SPECIFIED:           APVD                  25JUN2007     NAME
+
+                                                                                                                                                                                                                                                                                               mm                                            C. Eberwein
+                                                                                                                                                                                                                                                                                                                                            PRODUCT SPEC
+                                                                                                                                                                                                                                                                                                                                                                                        COVER, 90
+                                                                                                                                                                                                                                                                                                                        -
+                                                                                                                                                                                                                                                                                                          0 PLC
+                                                                                                                                                                                                                                                                                                          1 PLC         -
+                                                                                                                                                                                                                                                                                                                             ISO 8015                                                   Kappe, 90 Grad
+                                                                                                                                                                                                                                                                                                                                                   108-94020
+                                                                                                                                                                                                                                                                                                          2 PLC         -   DIN 16901-140                                               HDSCS - GROUP D
+                                                                                                                                                                                                                                                  COVER 90°                                               3 PLC         -                   APPLICATION SPEC
+                                                                                                                                                                                                       0-1563110-1        G                       Kappe 90°
+                                                                                                                                                                                                                                                                           1                              4 PLC         -                                                        SIZE    CAGE CODE   DRAWING NO                                        RESTRICTED TO
+                                                                                                                                                                                                                                                                                                          ANGLES                 2 $               114-18756
+
+                                                                                                                                                                                                        TE ORDER-NO.     REV.                     DESCRIPTION             ITEM
+                                                                                                                                                                                                                                                                                 MATERIAL
+
+                                                                                                                                                                                                                                                                                     PA66/6 (V-0)
+                                                                                                                                                                                                                                                                                                          FINISH
+
+                                                                                                                                                                                                                                                                                                                    BLACK
+                                                                                                                                                                                                                                                                                                                                            WEIGHT
+                                                                                                                                                                                                                                                                                                                                                               5.9g             A1 00779                     1563110                                             -
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                      G2
+                                                                                                                                                                                                        TE Bestell-Nr.                            Beschreibung                                                                                                                                                    SCALE         SHEET             OF            REV
+                                                                                                                                                                                                                                                                                          -                        schwarz                  CUSTOMER DRAWING                                                              5:1             1            1
+    4805 (3/13)
+

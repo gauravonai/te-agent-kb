@@ -1,0 +1,11 @@
+# te-kb/2-lite
+- doc{Dn:{no,t,rev,date,type,pg,f,rank}}  rank 1 product spec, 2 drawing/app spec, 3 catalogue
+- p{pn:{d display, f family, r role, t description, k keys{g group, cs contact sizes, ht rec|tabF|tabN|tabY, ty rec|tab, pos, key A-D, base, base_of, form strip|loose, cap rec|tab, th panel mm}, a{attr:[[value, ev...],...]} (more than one value = documents disagree), ev[], st a active|l legacy|o obsolete|u unknown}}
+- r[[from,to,type,confidence,conditions,[ev]]]
+- ru[{id,t,f selector,to selector,c,k text,ev}]  join rules by size/group ('=' same as from, '*' any)
+- ap[{id,c condition{zone,g,cs,tmax_gt,ht,diesel,mount},l block|warn|info,t,ev}]  application rules
+- spec[[name,value,unit,cond,[ev]]], pr[[param,value,unit,applies,cond,[ev]]]
+- ref[[number,title,[ev],uploaded]], un[[text,[ev],reason]], q[[question,[ev]]], gap[[doc,page,issue]], cf[[topic,[[value,[ev]],...]]]
+- inv[[pn,doc,page,verbatim row,series]]  every other PN string found in multi-series catalogues
+- log[[date,docs,summary]]
+- ev string: "D1:20:MCP 1.5K table row 1241380|verbatim quote"

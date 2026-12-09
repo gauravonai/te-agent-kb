@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TE Agent</title>
+<meta name="claude:search" content="TE Agent is an offline connector selector and parts database for TE Connectivity HDSCS heavy duty sealed connectors and AMP MCP contacts. A step-by-step wizard picks a housing and builds a full kit of mating housings, contacts, seals, plugs, covers, caps, slides and crimp tools, each with document and page proof. Black and yellow toolbar, tabs for parts, specs, process data, documents and conflicts.">
+<style>
+*{box-sizing:border-box}html,body{margin:0}body{font:14px/1.45 "Segoe UI",Roboto,Arial,sans-serif;color:#1a1a1a;background:#f2f2f2;padding-bottom:46px}
+a{color:inherit}button{font:inherit;cursor:pointer}
+.top{background:#000;color:#fff;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:8px 12px;position:sticky;top:0;z-index:5}
+.logo{background:#FCB026;color:#000;font-weight:800;padding:3px 9px;letter-spacing:.5px}
+.top input{flex:1;min-width:180px;padding:8px 10px;border:0;font-size:15px;border-radius:2px}
+.top .k{color:#FCB026;font-size:11px}
+.tabs{display:flex;overflow-x:auto;background:#222}.tabs button{background:none;border:0;color:#ccc;padding:9px 13px;white-space:nowrap}.tabs .on{background:#FCB026;color:#000;font-weight:700}
+main{padding:12px;max-width:1300px;margin:auto}
+.card{background:#fff;border:1px solid #d8d8d8;padding:12px;margin-bottom:12px}
+h2{font-size:16px;margin:0 0 8px}h3{font-size:13px;margin:12px 0 6px;text-transform:uppercase;letter-spacing:.4px;color:#555}
+.chips button{border:1px solid #999;background:#fff;border-radius:14px;padding:3px 10px;margin:2px;font-size:12.5px}.chips .on{background:#000;color:#FCB026;border-color:#000}
+table{width:100%;border-collapse:collapse;font-size:13px}th{background:#f3f3f3;text-align:left;padding:5px 6px;border-bottom:2px solid #000;font-size:12px;position:sticky;top:0}
+td{padding:5px 6px;border-bottom:1px solid #e6e6e6;vertical-align:top}tr.cl{cursor:pointer}tr.cl:hover{background:#fff6dd}
+.pn{font-family:Consolas,monospace;font-weight:700;cursor:pointer;text-decoration:underline dotted;white-space:nowrap}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 5px;border-radius:2px;color:#fff;margin-right:3px;vertical-align:1px}
+.S{background:#1b7f3a}.T{background:#2b5fb3}.D{background:#6b3fa0}.R{background:#9a6a00}.L{background:#888}.O{background:#555}.X{background:#c62828}.W{background:#d97706}.I{background:#0f766e}
+.ev{font-size:11.5px;color:#555}.ev b{color:#000}.q{font-style:italic;color:#444}
+.flag{background:#c62828;color:#fff;font-size:10.5px;font-weight:700;padding:1px 5px;border-radius:2px;cursor:help}
+.grp td{background:#000;color:#FCB026;font-weight:700;font-size:12px}
+#panel{position:fixed;top:0;right:0;width:min(640px,100%);height:100%;background:#fff;border-left:3px solid #FCB026;box-shadow:-4px 0 20px rgba(0,0,0,.2);overflow:auto;z-index:20;display:none;padding:12px 14px 60px}
+#panel .x{float:right;background:#000;color:#FCB026;border:0;padding:4px 10px;font-weight:700}
+.btn{background:#FCB026;color:#000;font-weight:700;border:1px solid #000;padding:5px 10px;margin:2px}.btn2{background:#fff;border:1px solid #000;padding:5px 10px;margin:2px}
+.step{display:inline-block;border:1px solid #d9b15a;background:#fff8e6;padding:3px 8px;margin:2px;font-size:12px;cursor:pointer}.step b{color:#7a5200}
+.opt{display:inline-block;border:1px solid #bbb;background:#fff;padding:8px 12px;margin:4px;min-width:60px;text-align:center;cursor:pointer;border-radius:4px}.opt:hover{border-color:#000;background:#fff4d6}.opt small{display:block;color:#666;font-size:11px}
+.note{font-size:12px;color:#555}.warnbox{border-left:4px solid #d97706;background:#fff7ed;padding:6px 8px;margin:4px 0;font-size:13px}.blockbox{border-left:4px solid #c62828;background:#fdecec;padding:6px 8px;margin:4px 0;font-size:13px}.infobox{border-left:4px solid #0f766e;background:#eefaf7;padding:6px 8px;margin:4px 0;font-size:13px}
+.foot{position:fixed;bottom:0;left:0;right:0;background:#000;color:#ddd;font-size:11.5px;padding:6px 12px;z-index:30}
+.muted{color:#777}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+input.f,select.f{padding:6px;border:1px solid #999;font:inherit;width:100%}label.f{font-size:12px;color:#555;display:block;margin-top:6px}
+@media(max-width:700px){.top .k{display:none}.foot{font-size:9.5px;padding:3px 8px}td,th{font-size:12px;padding:4px}.hide-s{display:none}main{padding:6px}}
+@media print{.top,.tabs,.foot,.noprint{display:none!important}#panel{position:static;display:block;box-shadow:none;border:0;width:100%}body{background:#fff}}
+</style></head><body>
+<div class="top"><span class="logo">TE AGENT</span><b id="fam">HDSCS</b><input id="q" placeholder="Search part no. (dashes, spaces, 0- ignored), words, series…" autocomplete="off"><span class="k">/ = search · Esc = close</span></div>
+<div class="tabs" id="tabs"></div>
+<main id="main"></main>
+<div id="panel"></div>
+<div class="foot">Built only from the TE documents listed in Documents. Not a validated BOM. A missing relationship is not proof of incompatibility. Verify against the latest TE documents before release.</div>
+<script type="application/json" id="te-family-data">__DATA__</script>
+<script>
+"use strict";
+const K=JSON.parse(document.getElementById('te-family-data').textContent);
+const P=K.p, R=K.r, ROLE={H:'Housing',HD:'Header',MH:'Mating housing',T:'Terminal / contact',WS:'Wire seal',CP:'Cavity plug',IS:'Interface seal',TPA:'TPA',CPA:'CPA',SL:'Secondary lock',CV:'Cover / backshell / cap',CL:'Fixing slide / clip',TC:'Crimp tool / die',TA:'Applicator',TX:'Extraction / lock tool',TI:'Insertion tool',O:'Other'};
+const RT={AT:'Accepts terminal',RS:'Seal',CP:'Cavity plug',LK:'Locked by (wedge/TPA)',MW:'Mates with',AC:'Accessory',TB:'Tooled by',SB:'Superseded by',VO:'Variant of',OS:'Other stated'};
+const CT={STATED:'S',TABLE:'T',DRAWING:'D',RULE:'R'};
+const HTN={rec:'Receptacle',tabF:'Tab + flange',tabN:'Tab, no flange',tabY:'Tab (Y)',header:'PCB header',dist:'Potential distributor',split:'Current splitter'};
+const $=s=>document.querySelector(s), esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const N=s=>String(s).toUpperCase().replace(/\s+/g,'').replace(/^0-/,'');
+const NS=s=>N(s).replace(/-/g,'');
+const INV={};K.inv.forEach(x=>{(INV[x[0]]=INV[x[0]]||[]).push(x)});
+const IDX={};R.forEach((r,i)=>{(IDX[r[0]]=IDX[r[0]]||[]).push([i,1]);(IDX[r[1]]=IDX[r[1]]||[]).push([i,0])});
+const DOCNO=d=>K.doc[d]?K.doc[d].no+' rev '+K.doc[d].rev:d;
+function evh(e){if(!e)return'';const [h,q]=String(e).split('|');const a=h.split(':');return `<span class="ev"><b>${esc(a[0])}</b> ${esc(DOCNO(a[0]))}, p.${esc(a[1])}, ${esc(a.slice(2).join(':'))}${q?` <span class="q">“${esc(q)}”</span>`:''}</span>`}
+function evl(l){return (l||[]).map(evh).join('<br>')}
+function pnh(n){const p=P[n];const d=p?p.d:n;return `<span class="pn" data-pn="${esc(n)}">${esc(d)}</span>`}
+function stTag(p){return p.st==='l'?'<span class="tag L" title="Only in old documents">LEGACY</span>':p.st==='o'?'<span class="tag O">OBSOLETE</span>':''}
+function cfFlag(p){let f=0;for(const k in p.a){if(p.a[k].length>1)f++}return f?`<span class="flag" title="Documents disagree; open part for both values">⚑ ${f}</span>`:''}
+function keyAttrs(p){const a=p.a,o=[];['contacts','wire size (mm²)','insulation diameter FLR (mm)','insulation Ø (mm)','material / plating','panel thickness','cable exit','tube / cable','colour','keying color'].forEach(k=>{if(a[k])o.push(esc(a[k][0][0]))});return o.slice(0,3).join(' · ')}
+/* ---------- tabs ---------- */
+const TABS=[['wiz','Wizard'],['parts','Parts'],['all','All TE parts'],['spec','Specs & rules'],['proc','Process data'],['docs','Documents'],['gaps','Gaps & conflicts'],['log','Change log']];
+let TAB='wiz';
+function tabs(){$('#tabs').innerHTML=TABS.map(t=>`<button data-t="${t[0]}" class="${t[0]===TAB?'on':''}">${t[1]}</button>`).join('')}
+$('#tabs').onclick=e=>{const t=e.target.dataset.t;if(t){TAB=t;render()}};
+function render(){tabs();({wiz:wizard,parts:parts,all:allParts,spec:specs,proc:proc,docs:docs,gaps:gaps,log:logv})[TAB]()}
+/* ---------- search ---------- */
+let QV='',ROLEF='';
+$('#q').oninput=e=>{QV=e.target.value;if(TAB!=='parts'&&TAB!=='all')TAB='parts';render()};
+document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('#q')){e.preventDefault();$('#q').focus()}if(e.key==='Escape')closeP()});
+function match(n,p){if(!QV)return true;const q=QV.trim();const qs=NS(q);if(qs.length>=3&&NS(n).includes(qs))return true;const t=(p.d+' '+p.t+' '+JSON.stringify(p.a)+' '+(p.k.g||'')).toLowerCase();return q.toLowerCase().split(/\s+/).every(w=>t.includes(w))}
+function parts(){const list=Object.keys(P).filter(n=>match(n,P[n]));const cnt={};list.forEach(n=>{cnt[P[n].r]=(cnt[P[n].r]||0)+1});
+ let h=`<div class="card"><div class="chips"><button data-r="" class="${!ROLEF?'on':''}">All (${list.length})</button>${Object.keys(ROLE).filter(r=>cnt[r]).map(r=>`<button data-r="${r}" class="${ROLEF===r?'on':''}">${ROLE[r]} (${cnt[r]})</button>`).join('')}</div></div>`;
+ const rows=list.filter(n=>!ROLEF||P[n].r===ROLEF).slice(0,600);
+ h+=`<div class="card"><table><tr><th>Part</th><th>Role</th><th>Description</th><th class="hide-s">Key data</th></tr>${rows.map(n=>{const p=P[n];return `<tr class="cl" data-pn="${n}"><td>${pnh(n)} ${stTag(p)}${cfFlag(p)}</td><td>${ROLE[p.r]||p.r}</td><td>${esc(p.t)}</td><td class="hide-s">${keyAttrs(p)}</td></tr>`}).join('')}</table>${list.length>600?'<p class="note">Showing first 600, refine search.</p>':''}</div>`;
+ const iv=QV&&NS(QV).length>=3?Object.keys(INV).filter(n=>NS(n).includes(NS(QV))&&!P[n]).slice(0,50):[];
+ if(iv.length)h+=`<div class="card"><h2>Also found in the full TE inventory (not yet curated)</h2>${invTable(iv)}</div>`;
+ $('#main').innerHTML=h;$('#main').querySelector('.chips').onclick=e=>{if(e.target.dataset.r!==undefined){ROLEF=e.target.dataset.r;parts()}}}
+function invTable(ns){return `<table><tr><th>Part</th><th>Series</th><th>Source row (verbatim)</th><th>Doc</th></tr>${ns.map(n=>INV[n].map((x,i)=>`<tr class="cl" data-pn="${esc(n)}"><td>${i?'':pnh(n)}</td><td>${esc(x[4])}</td><td class="q">${esc(x[3])}</td><td class="ev"><b>${x[1]}</b> p.${x[2]}</td></tr>`).join('')).join('')}</table>`}
+let SER='';
+function allParts(){const ser={};K.inv.forEach(x=>{ser[x[4]]=(ser[x[4]]||0)+1});const sl=Object.keys(ser).sort((a,b)=>ser[b]-ser[a]);
+ let ns=Object.keys(INV).filter(n=>!P[n]&&(!SER||INV[n].some(x=>x[4]===SER))&&(!QV||NS(n).includes(NS(QV))||INV[n].some(x=>x[3].toLowerCase().includes(QV.toLowerCase()))));
+ $('#main').innerHTML=`<div class="card"><h2>All TE parts found in the uploaded catalogues (${Object.keys(INV).length} part numbers + ${Object.keys(P).length} curated)</h2><p class="note">Inventory level: each part shows the exact catalogue row it appears in, with page. Families other than HDSCS are not yet curated into kits; their explicit table pairings (wedgelock/TPA, crimp tools) are linked.</p><div class="chips"><button data-s="" class="${!SER?'on':''}">All</button>${sl.slice(0,40).map(s=>`<button data-s="${esc(s)}" class="${SER===s?'on':''}">${esc(s)} (${ser[s]})</button>`).join('')}</div></div><div class="card">${invTable(ns.slice(0,400))}${ns.length>400?`<p class="note">${ns.length} matches, showing 400 — search to narrow.</p>`:''}</div>`;
+ $('#main').querySelector('.chips').onclick=e=>{if(e.target.dataset.s!==undefined){SER=e.target.dataset.s;allParts()}}}
+/* ---------- relations incl. rules ---------- */
+function side(x,s,o){if(!x)return false;for(const k in s){const v=s[k];if(k==='pn')continue;if(v==='*')continue;
+ if(v==='='){if(o&&x.k[k]!==o.k[k])return false;continue}
+ if(k==='cap'&&v===null){if(x.k.cap)return false;continue}
+ if(k==='r'){if(x.r!==v)return false;continue}
+ const xv=x.k[k];if(Array.isArray(v)){if(!v.includes(xv))return false}else if(Array.isArray(xv)){if(!xv.includes(v))return false}else if(xv!==v)return false}return true}
+function ruleRel(n){const p=P[n],out=[];if(!p)return out;const keys=Object.keys(P);
+ K.ru.forEach(u=>{if(u.to.pn){if(side(p,u.f))u.to.pn.forEach(m=>{if(m!==n)out.push([u,m,1])});
+   else if(u.to.pn.includes(n))keys.forEach(m=>{if(m!==n&&!P[m].k.base_of&&side(P[m],u.f))out.push([u,m,0])});return}
+  if(side(p,u.f))keys.forEach(m=>{const q=P[m];if(m!==n&&!q.k.base_of&&side(q,u.to,p))out.push([u,m,1])});
+  if(side(p,u.to))keys.forEach(m=>{const q=P[m];if(m!==n&&!q.k.base_of&&side(q,u.f)&&side(p,u.to,q))out.push([u,m,0])})});return out}
+function relsOf(n){const out=[];(IDX[n]||[]).forEach(([i,fw])=>{const r=R[i];out.push({t:r[2],c:r[3],k:r[4],ev:r[5],o:fw?r[1]:r[0],dir:fw})});return out}
+function relBlock(n){const ex=relsOf(n);const ru=ruleRel(n);const by={};
+ ex.forEach(x=>{const p=P[x.o];const g=p?(ROLE[p.r]||p.r):'Other TE part';(by[g]=by[g]||[]).push(`<tr><td>${pnh(x.o)}${p?stTag(p):''}</td><td>${x.dir?RT[x.t]:'← '+RT[x.t]}</td><td><span class="tag ${CT[x.c]||'T'}">${x.c}</span> ${esc(x.k)}<br>${evl(x.ev)}</td></tr>`)});
+ const seen=new Set(ex.map(x=>x.o));const rg={};ru.forEach(([u,m,fw])=>{if(seen.has(m))return;const p=P[m];const g=(ROLE[p.r]||p.r);(rg[g]=rg[g]||{});(rg[g][u.id]=rg[g][u.id]||{u,fw,ms:[]}).ms.push(m)});
+ Object.keys(rg).forEach(g=>Object.values(rg[g]).forEach(({u,fw,ms})=>{(by[g]=by[g]||[]).push(`<tr><td>${ms.slice(0,40).map(pnh).join(' ')}${ms.length>40?` <span class="note">+${ms.length-40} more</span>`:''}</td><td>${fw?RT[u.t]:'← '+RT[u.t]}</td><td><span class="tag R">RULE</span><span class="tag ${CT[u.c]}">${u.c}</span> ${esc(u.k)}<br>${evl(u.ev)}</td></tr>`)}));
+ const gs=Object.keys(by);if(!gs.length)return '<p class="note">No documented relationships yet.</p>';
+ return `<table><tr><th>Part</th><th>Link</th><th>Condition & proof</th></tr>${gs.map(g=>`<tr class="grp"><td colspan=3>${esc(g)}</td></tr>`+by[g].join('')).join('')}</table>`}
+/* ---------- panel ---------- */
+function openP(n){const p=P[n];let h=`<button class="x noprint" onclick="closeP()">✕ Esc</button>`;
+ if(!p){h+=`<h2>${esc(n)}</h2><p class="note">Inventory part (not curated). Rows found in the documents:</p>${INV[n]?invTable([n]):''}<h3>Linked</h3>${relBlock(n)}`;showP(h);return}
+ h+=`<h2>${esc(p.d)} ${stTag(p)}</h2><p>${esc(p.t)}<br><span class="note">${ROLE[p.r]||p.r}${p.k.g?' · group '+esc(p.k.g):''}${p.k.ht?' · '+HTN[p.k.ht]:''}</span></p>`;
+ if(p.r==='H')h+=`<button class="btn noprint" onclick="kit('${n}')">Kit list</button> `;
+ h+=`<button class="btn2 noprint" onclick="window.print()">Print</button><h3>Attributes</h3><table>${Object.keys(p.a).map(k=>{const v=p.a[k];return `<tr><td><b>${esc(k)}</b>${v.length>1?' <span class="flag">⚑ docs disagree</span>':''}</td><td>${v.map((x,i)=>`${i?'<hr style="border:0;border-top:1px dashed #ccc">':''}${esc(x[0])}<br>${evl(x.slice(1))}`).join('')}</td></tr>`}).join('')}</table><h3>Seen in</h3>${evl(p.ev)}<h3>Related parts (both directions)</h3>${relBlock(n)}`;
+ showP(h)}
+function showP(h){const e=$('#panel');e.innerHTML=h;e.style.display='block';e.scrollTop=0}
+function closeP(){$('#panel').style.display='none'}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-pn]');if(t&&!e.target.closest('button'))openP(t.dataset.pn)});
+/* ---------- kit ---------- */
+function rng(s){s=String(s||'').replace(/mm²|mm/g,'');const m=s.match(/(>?)\s*([\d.]+)\s*-\s*([\d.]+)/);if(m)return[parseFloat(m[2])+(m[1]?1e-6:0),parseFloat(m[3])];const x=s.match(/max\s*([\d.]+)/);if(x)return[0,parseFloat(x[1])];const v=s.match(/^\s*([\d.]+)/);if(v)return[parseFloat(v[1]),parseFloat(v[1])];return null}
+function inR(v,s){const r=rng(s);return r&&v>=r[0]-1e-9&&v<=r[1]+1e-9}
+let APP={zone:'',tmax:'',diesel:false,wire:{},ins:{},panel:''};
+function apCheck(h){const p=P[h],o=[];K.ap.forEach(a=>{const c=a.c;let hit=true;
+ if(c.zone&&APP.zone!==c.zone)hit=false;if(c.g&&!c.g.includes(p.k.g))hit=false;if(c.cs&&!(p.k.cs||[]).includes(c.cs))hit=false;
+ if(c.tmax_gt&&!(parseFloat(APP.tmax)>c.tmax_gt))hit=false;if(c.ht&&p.k.ht!==c.ht)hit=false;if(c.diesel&&!APP.diesel)hit=false;
+ if(c.mount&&p.k.ht!=='tabN')hit=false;if(c.tab&&!String(p.k.ht||'').startsWith('tab'))hit=false;if(c.wire_gt&&!(parseFloat((APP.wire||{})[c.wire_gt[0]])>c.wire_gt[1]))hit=false;if(hit)o.push(a)});return o}
+function kitData(h){const p=P[h],L=[];const add=(sec,n,why,c,evs,extra)=>L.push({sec,n,why,c,evs:evs||[],extra});
+ relsOf(h).filter(x=>x.t==='MW').forEach(x=>add('Mates with',x.o,x.k,x.c,x.ev));
+ const ty=p.k.ht==='rec'?'rec':'tab';
+ (p.k.cs||[]).forEach(s=>{const w=parseFloat(APP.wire[s]),iD=parseFloat(APP.ins[s]);const bases=Object.keys(P).filter(m=>{const q=P[m];return q.r==='T'&&q.k.base&&q.k.form==='strip'&&q.k.ty===ty&&(q.k.cs||[]).includes(s)});
+  const u=K.ru.find(x=>x.id===`AT-${ty==='rec'?'R':'T'}-${s}`);
+  bases.forEach(b=>{const q=P[b];const wr=q.a['wire size (mm²)'];if(w&&!wr.some(v=>inR(w,v[0])))return;add(`Contacts ${s} (${ty==='rec'?'receptacle':'tab'})`,b,`${wr.map(v=>v[0]).join(' / ')} mm²; ins ${q.a['insulation diameter FLR (mm)'][0][0]}; codes ${q.a['finish codes'][0][0]}`+(q.st==='l'?' — LEGACY':''),'RULE',u?u.ev:[])});
+  const seals=Object.keys(P).filter(m=>P[m].r==='WS'&&(P[m].k.cs||[]).includes(s));const us=K.ru.find(x=>x.id==='RS-'+s);
+  seals.forEach(m=>{const q=P[m];const ir=q.a['insulation Ø (mm)'];if(iD&&ir&&!ir.some(v=>inR(iD,v[0])))return;let why=(ir?'Ø '+ir.map(v=>v[0]).join(' / '):'')+(q.a.temperature?'; '+q.a.temperature[0][0]:'');add(`Wire seals ${s}`,m,why,'RULE',us?us.ev:[])});
+  Object.keys(P).filter(m=>P[m].r==='CP'&&(P[m].k.cs||[]).includes(s)).forEach(m=>add(`Cavity plugs ${s}`,m,'fill every unused cavity'+(P[m].a['cavity size (mm)']?'; cavity '+P[m].a['cavity size (mm)'][0][0]+' mm':'')+(P[m].a['insertion depth']?'; depth '+P[m].a['insertion depth'][0][0]:''),'RULE',(K.ru.find(x=>x.id==='CP-'+s)||{}).ev));
+  XT(s,ty).forEach(([m,u])=>add('Tools',m,u.k,'RULE',u.ev));
+  L.filter(x=>x.sec.startsWith('Contacts '+s)).forEach(c=>relsOf(c.n).filter(r=>r.t==='TB').forEach(r=>add('Crimp tooling '+s,r.o,'for '+P[c.n].d+': '+r.k,r.c,r.ev)))});
+ relsOf(h).filter(x=>x.t!=='MW').forEach(x=>add(x.t==='RS'?'Wire seals (stated for this housing)':x.t==='AC'?'Accessories (stated for this housing)':RT[x.t],x.o,x.k,x.c,x.ev));
+ const g=p.k.g;if(g&&!p.k.nga){Object.keys(P).forEach(m=>{const q=P[m];if(q.k.g!==g)return;
+  if(q.r==='CV'&&!q.k.cap){const st=q.k.fitg===g&&q.a['suitable for (stated)'];add('Backshells / covers (same group)',m,(q.a['cable exit']?q.a['cable exit'][0][0]+' exit':'')+(q.a['tube / cable']?', '+q.a['tube / cable'][0][0]:'')+(st?' — drawing: '+st[0][0]:''),st?'STATED':'RULE',st?st[0].slice(1).concat(K.ru.find(x=>x.id==='AC-CV').ev):K.ru.find(x=>x.id==='AC-CV').ev)}
+  if(q.r==='CV'&&q.k.cap&&q.k.cap===(p.k.ht==='rec'?'rec':'tab'))add('Protection cap',m,q.a['counterpart (stated)'][0][0],'STATED',K.ru.find(x=>x.id===(p.k.ht==='rec'?'AC-CAP-R':'AC-CAP-T')).ev);
+  if(q.r==='CL'&&p.k.ht==='tabF'){const pt=parseFloat(APP.panel);if(pt&&Math.abs(parseFloat(q.k.th)-pt)>0.051)return;const bs=h.replace(/^\d-/,''),onD=(q.k.dwg||[]).includes(bs);add('Fixing slide',m,'panel '+q.k.th+' mm'+(q.k.restricted?' — CUSTOMER RESTRICTED':'')+(onD?' — listed on housing drawing':''),onD?'STATED':'RULE',onD?q.ev.filter(e=>e.startsWith('D10')).concat(K.ru.find(x=>x.id==='AC-SL').ev):K.ru.find(x=>x.id==='AC-SL').ev)}})}
+ const lk=K.ru.find(x=>x.id==='TB-LOCK');lk.to.pn.forEach(m=>add('Tools',m,lk.k,'STATED',lk.ev));
+ const RK={STATED:4,DRAWING:3,TABLE:2,RULE:1},M=new Map();L.forEach(x=>{const k=x.sec+x.n,y=M.get(k);if(!y){M.set(k,x);return}if((RK[x.c]||0)>(RK[y.c]||0)){x.evs=x.evs.concat(y.evs);x.why=x.why+' | '+y.why;M.set(k,x)}else{y.evs=y.evs.concat(x.evs)}});return[...M.values()]}
+function XT(s,ty){const o=[];K.ru.filter(u=>u.id.startsWith('TB-T')&&u.f.cs===s&&u.f.ty===ty).forEach(u=>u.to.pn.forEach(m=>o.push([m,u])));return o}
+function kit(h){const p=P[h],L=kitData(h),A=apCheck(h);let cur='';
+ let x=`<button class="x noprint" onclick="closeP()">✕ Esc</button><h2>Kit list — ${esc(p.d)}</h2><p>${esc(p.t)}</p>`;
+ x+=A.map(a=>`<div class="${a.l==='block'?'blockbox':a.l==='warn'?'warnbox':'infobox'}"><span class="tag ${a.l==='block'?'X':a.l==='warn'?'W':'I'}">${a.l.toUpperCase()}</span>${esc(a.t)}<br>${evl(a.ev)}</div>`).join('');
+ x+=`<p class="noprint"><button class="btn" onclick="copyKit('${h}')">Copy as text</button><button class="btn2" onclick="csvKit('${h}')">Download CSV</button><button class="btn2" onclick="window.print()">Print</button></p><table><tr><th>Part</th><th>Why / condition</th><th>Proof</th></tr>`;
+ L.forEach(r=>{if(r.sec!==cur){cur=r.sec;x+=`<tr class="grp"><td colspan=3>${esc(cur)}</td></tr>`}x+=`<tr><td>${pnh(r.n)}</td><td>${esc(r.why)}</td><td><span class="tag ${CT[r.c]||'T'}">${r.c}</span> ${evl((r.evs||[]).slice(0,2))}</td></tr>`});
+ x+=`</table><p class="note">RULE = linked by documented contact size / housing group rule, not a part-by-part pairing. Wire size and insulation Ø filters use the catalogue ranges as printed.</p>`;showP(x)}
+function kitText(h){const L=kitData(h);let s='TE Agent kit for '+P[h].d+'\n',c='';L.forEach(r=>{if(r.sec!==c){c=r.sec;s+='\n['+c+']\n'}s+=(P[r.n]?P[r.n].d:r.n)+'\t'+r.why+'\t'+r.c+'\n'});apCheck(h).forEach(a=>s+='\n'+a.l.toUpperCase()+': '+a.t);return s+'\n\nNot a validated BOM. Verify against the latest TE documents.'}
+function copyKit(h){const t=kitText(h);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()});}
+function csvKit(h){const L=kitData(h);const q=s=>'"'+String(s).replace(/"/g,'""')+'"';let s='Section,TE part,Role,Why / condition,Confidence,Proof\n';L.forEach(r=>{const p=P[r.n];s+=[r.sec,p?p.d:r.n,p?ROLE[p.r]:'',r.why,r.c,(r.evs||[]).map(e=>e.split('|')[0]).join('; ')].map(q).join(',')+'\n'});const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+s],{type:'text/csv'}));a.download='TE_kit_'+P[h].d+'.csv';a.click()}
+/* ---------- wizard ---------- */
+let W={pos:'',cs:'',key:'',ht:'',g:''};const SK=new Set();
+const HS=()=>Object.keys(P).filter(n=>P[n].r==='H'&&P[n].k.pos);
+function wizard(){const all=HS();const f=all.filter(n=>{const k=P[n].k;return(!W.pos||String(k.pos)===W.pos)&&(!W.cs||k.cont===W.cs||(W.cs==='other'&&!k.cont))&&(!W.key||k.key===W.key)&&(!W.ht||k.ht===W.ht)&&(!W.g||k.g===W.g)});
+ const opts=(field,get,lab)=>{const c={};f.forEach(n=>{const v=get(P[n]);if(v!=null&&v!=='')c[v]=(c[v]||0)+1});return Object.keys(c).sort((a,b)=>isNaN(a)?a.localeCompare(b):a-b).map(v=>`<span class="opt" data-w="${field}" data-v="${esc(v)}">${esc(lab?lab(v):v)}<small>${c[v]} part${c[v]>1?'s':''}</small></span>`).join('')};
+ const st=[['pos','Positions',W.pos],['cs','Contacts',W.cs],['g','Group',W.g],['key','Coding',W.key],['ht','Housing type',W.ht?HTN[W.ht]:'']];
+ let h=`<div class="card"><h2>Connector wizard — HDSCS (fully curated)</h2><p class="note">Every option below exists in the documents, so you never hit a dead end. Click a step to change it. Other series: use the All TE parts tab.</p>${st.map(s=>`<span class="step" data-clr="${s[0]}"><b>${s[1]}:</b> ${esc(s[2]||'any')}${s[2]?' ✕':''}</span>`).join('')}</div>`;
+ const left=[['pos','Positions',p=>p.k.pos],['cs','Contact mix',p=>p.k.cont],['g','Group',p=>p.k.g],['key','Coding (A black, B gray, C green, D blue)',p=>p.k.key],['ht','Housing type',p=>p.k.ht,v=>HTN[v]]].filter(s=>!W[s[0]]&&!SK.has(s[0]));
+ if(f.length>1&&left.length){const s=left[0];h+=`<div class="card"><h2>Choose ${s[1]}</h2>${opts(s[0],s[2],s[3])}<p class="note">Or skip: <span class="opt" data-skip="${s[0]}">any</span></p></div>`}
+ let wh=`<div class="card"><h2>Where is it used? (rules from 108-94020 / 114-18756)</h2><div class="grid2"><div><label class="f">Zone</label><select class="f" id="az"><option value="">— not set —</option><option value="engine" ${APP.zone==='engine'?'selected':''}>Engine / gearbox</option><option value="chassis" ${APP.zone==='chassis'?'selected':''}>Chassis</option><option value="cab" ${APP.zone==='cab'?'selected':''}>Cab / protected</option></select></div><div><label class="f">Max temperature °C</label><input class="f" id="at" type="number" value="${esc(APP.tmax)}"></div><div><label class="f">Diesel splash?</label><select class="f" id="ad"><option value="">No</option><option value="1" ${APP.diesel?'selected':''}>Yes</option></select></div><div><label class="f">Panel thickness mm (flanged)</label><input class="f" id="ap" type="number" step="0.1" value="${esc(APP.panel)}"></div></div>
+ <div class="grid2">${['1.5K','2.8','6.3/4.8K'].map(s=>`<div><label class="f">${s}: wire mm² / insulation Ø mm</label><input class="f" data-wire="${s}" placeholder="wire e.g. 1.0" value="${esc(APP.wire[s]||'')}" style="width:48%"> <input class="f" data-ins="${s}" placeholder="Ø e.g. 1.9" value="${esc(APP.ins[s]||'')}" style="width:48%"></div>`).join('')}</div></div>`;
+ h+=wh;
+ const blocked=n=>apCheck(n).some(a=>a.l==='block');
+ h+=`<div class="card"><h2>${f.length} matching housing${f.length!==1?'s':''}</h2><table><tr><th>Part</th><th>Description</th><th></th></tr>${f.slice(0,200).map(n=>`<tr><td>${pnh(n)}</td><td>${esc(P[n].t)} ${blocked(n)?'<span class="tag X">BLOCKED by rule</span>':''}</td><td><button class="btn" data-kit="${n}">Kit</button></td></tr>`).join('')}</table>${f.length===0?'<p>No housing fits all choices. Click a step above to relax it.</p>':''}</div>`;
+ $('#main').innerHTML=h;
+ const m=$('#main');m.onclick=e=>{const t=e.target.closest('[data-w],[data-clr],[data-skip],[data-kit]');if(!t)return;if(t.dataset.kit){kit(t.dataset.kit);return}if(t.dataset.w)W[t.dataset.w]=t.dataset.v;if(t.dataset.clr){W[t.dataset.clr]='';SK.delete(t.dataset.clr)}if(t.dataset.skip)SK.add(t.dataset.skip);wizard()};
+ m.onchange=e=>{const t=e.target;if(t.id==='az')APP.zone=t.value;if(t.id==='at')APP.tmax=t.value;if(t.id==='ad')APP.diesel=!!t.value;if(t.id==='ap')APP.panel=t.value;if(t.dataset.wire)APP.wire[t.dataset.wire]=t.value;if(t.dataset.ins)APP.ins[t.dataset.ins]=t.value;wizard()}}
+/* ---------- other tabs ---------- */
+function specs(){const f=K.fam.hdscs;$('#main').innerHTML=`<div class="card"><h2>${esc(f.n)}</h2><p>${esc(f.type)}. ${esc(f.desc)}</p><table><tr><th>Spec</th><th>Value</th><th>Conditions & proof</th></tr>${K.spec.map(s=>`<tr><td><b>${esc(s[0])}</b></td><td>${esc(s[1])} ${esc(s[2])}</td><td>${esc(s[3])}<br>${evl(s[4])}</td></tr>`).join('')}</table></div>
+ <div class="card"><h2>Application rules (checked in wizard and kit)</h2><table>${K.ap.map(a=>`<tr><td><span class="tag ${a.l==='block'?'X':a.l==='warn'?'W':'I'}">${a.l.toUpperCase()}</span></td><td>${esc(a.t)}<br>${evl(a.ev)}</td></tr>`).join('')}</table></div>
+ <div class="card"><h2>Linking rules (size / group)</h2><table>${K.ru.map(u=>`<tr><td><b>${u.id}</b></td><td>${RT[u.t]} <span class="tag ${CT[u.c]}">${u.c}</span><br>${esc(u.k)}<br>${evl(u.ev)}</td></tr>`).join('')}</table></div>`}
+function proc(){$('#main').innerHTML=`<div class="card"><h2>Process data</h2><table><tr><th>Parameter</th><th>Value</th><th>Applies / conditions / proof</th></tr>${K.pr.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])} ${esc(r[2])}</td><td>${esc((r[3]||[]).join(', '))} ${esc(r[4])}<br>${evl(r[5])}</td></tr>`).join('')}</table></div>`}
+function docs(){$('#main').innerHTML=`<div class="card"><h2>Uploaded documents</h2><table><tr><th>ID</th><th>Number</th><th>Title</th><th>Rev / date</th><th>Pages</th></tr>${Object.keys(K.doc).map(d=>{const x=K.doc[d];return `<tr><td><b>${d}</b></td><td>${esc(x.no)}</td><td>${esc(x.t)}<br><span class="note">${esc(x.type)} · ${esc(x.f)}</span></td><td>${esc(x.rev)}<br>${esc(x.date)}</td><td>${x.pg}</td></tr>`}).join('')}</table></div>
+ <div class="card"><h2>All TE documents mentioned (download wish list)</h2><table><tr><th>Number</th><th>Title</th><th>Uploaded</th><th>Mentioned in</th></tr>${K.ref.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${r[3]?'<span class="tag S">YES</span>':'<span class="tag X">NO</span>'}</td><td>${evl(r[2])}</td></tr>`).join('')}</table></div>`}
+function gaps(){$('#main').innerHTML=`<div class="card"><h2>Conflicts between documents (${K.cf.length})</h2><p class="note">Precedence: product spec 108 > drawing > catalogue; newest revision wins; both values kept.</p><table>${K.cf.map(c=>`<tr><td><b>${esc(c[0])}</b></td><td>${c[1].map(v=>`<span class="flag">⚑</span> ${esc(v[0])}<br>${evl(v[1])}`).join('<hr style="border:0;border-top:1px dashed #ccc">')}</td></tr>`).join('')}</table></div>
+ <div class="card"><h2>Open questions</h2><table>${K.q.map(q=>`<tr><td>${esc(q[0])}<br>${evl(q[1])}</td></tr>`).join('')}</table></div>
+ <div class="card"><h2>Reading gaps</h2><table>${K.gap.map(g=>`<tr><td><b>${g[0]}</b> p.${g[1]}</td><td>${esc(g[2])}</td></tr>`).join('')}</table></div>
+ <div class="card"><h2>Unclassified part-number strings</h2><table>${K.un.map(u=>`<tr><td><b>${esc(u[0])}</b></td><td>${esc(u[2])}<br>${evl(u[1])}</td></tr>`).join('')}</table></div>`}
+function logv(){$('#main').innerHTML=`<div class="card"><h2>Change log</h2><table><tr><th>Date</th><th>Docs</th><th>Change</th></tr>${K.log.map(l=>`<tr><td>${esc(l[0])}</td><td>${esc(l[1])}</td><td>${esc(l[2])}</td></tr>`).join('')}</table><p class="note">Data schema ${esc(K.s)} · generated ${esc(K.gen)} · audit: ${K._audit.strings} part-number strings scanned, ${K._audit.unclassified} unclassified.</p></div>`}
+render();
+</script></body></html>

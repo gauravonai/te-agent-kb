@@ -1,0 +1,1755 @@
+                                                      APPLICATION SPECIFICATION                                              114-18756
+                                                        Verarbeitungsspezifikation                                           02DEC 2021 Rev. F1
+
+
+
+
+                                        Heavy Duty Sealed Connector Series
+                                                 2 to 18 positions
+                                          for AMP MCP* Contact Systems
+
+
+
+                     Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                       2 bis 18polig
+                               für AMP MCP* Kontaktsysteme
+
+
+
+
+                                                                         DRW
+                                                                         Mahnke, B.
+                                                                         JUN 2016
+
+F1      HDSCS abbreviation removed             Woeber, A     02DEC2021   CHK
+            New text 3.5.3 added.                                        Krauss, St.
+ F                                              Gilch, S.    06OKT2017   JUN 2016                              TE Connectivity
+        Dimensions at 3.6.2.3 added
+                                                                                                               AMPèrestraße 12-14
+        Cover sheet added, as well as
+                                                                                                               D-64625 Bensheim
+ E      text and figure 4.1.2 on page          Krauss, St.   20APR2016
+                                                                                                               GERMANY
+                      39
+         Item 4, Packaging condition                                     APVD                     NO                      REV        LOC
+ D                 modified
+                                               Krauss, St.   25AUG2015
+                                                                         Goeppel, Ch.
+ C                     -                       Granzow, J.   12JUL2014   JUN 2016                  114-18756                    F1         AI
+ B                         -                   Granzow, J.   06MAY2011
+ A             Spezifikation erstellt          Granzow, J.   06OCT2008                    Title
+                                                                         PAGE             HEAVY DUTY SEALED CONNECTOR SERIES
+REV           REVISION RECORD                       APVD       DATE      1 OF 41          Hoch beanspruchbare Steckverbinder-Serie,
+                                                                                          gedichtet
+
+
+Tyco Electronics Corporation,                                              This specification is a controlled document.
+a TE Connectivity Ltd. Company;         *
+                                                                                                                                                1 of 41
+Schaffhausen, Ch-8200.                  Trademark
+                                                                           © Tyco Electronics Corporation, a TE Connectivity Ltd.          ECOC EGA0
+                                                                           Company All Rights Reserved
+                                                                  APPLICATION SPECIFICATION
+                                                                    Verarbeitungsspezifikation
+                             Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                                                       114-18756
+                             Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme                                              Rev. F1
+
+
+
+CONTENT
+
+ 1.     General .....................................................................................................................................................4
+   1.1    Purpose ................................................................................................................................................4
+   1.2    Customer Drawing ................................................................................................................................4
+   1.3    Product Specification ............................................................................................................................4
+   1.4    Product Group Drawing ........................................................................................................................4
+   1.5    Contact Systems ..................................................................................................................................5
+ 2. Product Description .....................................................................................................................................6
+   2.1    Socket Housing ....................................................................................................................................6
+   2.2    Tab Housing .........................................................................................................................................7
+   2.3    Accessories ..........................................................................................................................................8
+   2.3.1    Fixing Slide for Flange Tab Housing .................................................................................................9
+   2.3.2    Covers .............................................................................................................................................10
+   2.3.3    Protection Caps ..............................................................................................................................11
+ 3. Application Description ..............................................................................................................................12
+   3.1    Loading Housings with Contacts ........................................................................................................12
+   3.1.1    Socket Housing ...............................................................................................................................12
+   3.1.2    Tab Housing ....................................................................................................................................13
+   3.2    Secondary Locking Device .................................................................................................................14
+   3.2.1    Locking ............................................................................................................................................14
+   3.2.2    Unlocking ........................................................................................................................................15
+   3.3    Insertion of Cavity Plugs .....................................................................................................................16
+   3.4    Extracting Contacts from the Housings ............................................................................................17
+   3.4.1    Socket Housing ...............................................................................................................................17
+   3.4.2    Tab Housing ....................................................................................................................................18
+   3.5    Connector Mating & Un-mating ..........................................................................................................19
+   3.5.1    Connector Mating ............................................................................................................................19
+   3.5.2    Connector Un-mating ......................................................................................................................21
+   3.5.3    Connector Mating & Un-mating under load ....................................................................................22
+   3.6    Mounting Options of Tab Housings ....................................................................................................22
+   3.6.1    Housings without Flange.................................................................................................................22
+   3.6.1.1     Usage of a Fixing Clip .................................................................................................................23
+   3.6.2    Housing with Flange .......................................................................................................................24
+   3.6.2.1     Installation Position .....................................................................................................................26
+   3.6.2.2     Mounting of Fixing Slide ..............................................................................................................27
+   3.6.2.3     Note regarding the ice water shock performance .......................................................................29
+   3.7    Covers ................................................................................................................................................31
+   3.7.1    Mounting .........................................................................................................................................31
+   3.7.1.1     Corrugated tube, PVC hose & cable tie fixation .........................................................................32
+   3.7.2    Dismounting ....................................................................................................................................33
+   3.7.3    Usage of ISO 15170/ DIN72585 Covers from TE Connectivity portfolio ......................................35
+   3.8    Protection cap .....................................................................................................................................36
+   3.8.1    Socket housing mount ....................................................................................................................36
+   3.8.2    Socket Housing dismount ...............................................................................................................36
+   3.8.3    Tab Housing & Tab Header mount .................................................................................................37
+   3.8.4    Tab Housing & Tab Header dismount ............................................................................................38
+   3.8.5    Usage of Protection Caps on Tab Headers ...................................................................................39
+ 4.0    Packaging...............................................................................................................................................40
+   4.1    Delivery Condition ..............................................................................................................................40
+
+
+
+
+                                                                                                                                                            2 of 41
+                                                                 APPLICATION SPECIFICATION
+                                                                   Verarbeitungsspezifikation
+                             Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                                                      114-18756
+                             Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme                                             Rev. F1
+
+
+
+INHALTSVERZEICHNIS
+
+ 1.  Allgemein .....................................................................................................................................................4
+   1.1    Zweck ...................................................................................................................................................4
+   1.2    Kundenzeichnung .................................................................................................................................4
+   1.3    Produktspezifikation .............................................................................................................................4
+   1.4    Produktgruppenzeichnung....................................................................................................................4
+   1.5    Kontaktsysteme ....................................................................................................................................5
+ 2. Produktdarstellung .......................................................................................................................................6
+   2.1    Buchsengehäuse ..................................................................................................................................6
+   2.2    Flachsteckergehäuse ...........................................................................................................................7
+   2.3    Zubehör ................................................................................................................................................8
+   2.3.1    Befestigungsschieber für Flanschgehäuse ......................................................................................9
+   2.3.2    Kappen ............................................................................................................................................10
+   2.3.3    Schutzkappen .................................................................................................................................11
+ 3. Verarbeitungshinweise ..............................................................................................................................12
+   3.1    Bestücken der Gehäuse mit Kontakten ..............................................................................................12
+   3.1.1    Buchsengehäuse ............................................................................................................................12
+   3.1.2    Flachsteckergehäuse ......................................................................................................................13
+   3.2    Zweite Kontaktsicherung ....................................................................................................................14
+   3.2.1    Verriegelung ....................................................................................................................................14
+   3.2.2    Entriegelung ....................................................................................................................................15
+   3.3    Montage von Blindstopfen ..................................................................................................................16
+   3.4    Ausdrücken der Kontakte aus den Gehäusen...................................................................................17
+   3.4.1    Buchsengehäuse ............................................................................................................................17
+   3.4.2    Flachsteckergehäuse ......................................................................................................................18
+   3.5    Stecken & Lösen des Steckverbinders ...............................................................................................19
+   3.5.1    Stecken des Steckerverbinders ......................................................................................................19
+   3.5.2    Lösen des Steckverbinders.............................................................................................................21
+   3.5.3    Stecken & Lösen des Steckverbinders unter Last ..........................................................................22
+   3.6    Befestigungsmöglichkeiten der Flachsteckergehäuse ......................................................................22
+   3.6.1    Gehäuse ohne Flansch ...................................................................................................................22
+   3.6.1.1     Verwendung eines Befestigungs-Clips .......................................................................................23
+   3.6.2    Gehäuse mit Flansch ......................................................................................................................24
+   3.6.2.1     Einbaulage ..................................................................................................................................26
+   3.6.2.2     Montage des Befestigungsschiebers ..........................................................................................27
+   3.6.2.3     Hinweis zur Eiswasserschock-Fähigkeit .....................................................................................29
+   3.7      Abdeckkappen ................................................................................................................................31
+   3.7.1    Montage ..........................................................................................................................................31
+   3.7.1.1     Wellrohr, PVC Schlauch & Kabelbinder Befestigung .................................................................32
+   3.7.2    Demontage .....................................................................................................................................33
+   3.7.3    Verwendung von ISO 15170/ DIN 72585 Kappen aus der TE Connectivity Produktpalette ..........35
+   3.8    Schutzkappen .....................................................................................................................................36
+   3.8.1    Montage an Buchsengehäuse ........................................................................................................36
+   3.8.2    Demontage an Buchsengehäuse ...................................................................................................36
+   3.8.3    Montage an Flachsteckergehäusen & Messerleisten ....................................................................37
+   3.8.4    Demontage an Flachsteckergehäusen & Messerleisten ...............................................................38
+   3.8.5    Verwendung von Schutzkappen auf Messerleisten .......................................................................39
+ 4.0    Verpackung ............................................................................................................................................40
+   4.1    Anlieferzustand ...................................................................................................................................40
+
+
+
+
+                                                                                                                                                           3 of 41
+                                               APPLICATION SPECIFICATION
+                                                 Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                  114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme         Rev. F1
+
+
+1.       General                                             1.       Allgemein
+1.1      Purpose
+                                                             1.1      Zweck
+
+                                                           Diese Spezifikation beinhaltet die Richtlinien zur
+This specification includes the guidelines for application Montage der genannten Steckverbindungen und deren
+and mounting of subject connectors and their accesso- Zubehör.
+ries.
+
+1.2      Customer Drawing                                    1.2      Kundenzeichnung
+
+For dimensions, materials and surface finishes etc. see Maße, Werkstoffe und Oberflächenangaben sind den
+the current customer drawings.                          jeweils aktuell gültigen Kundenzeichnungen zu
+                                                        entnehmen.
+1.3      Product Specification                               1.3      Produktspezifikation
+
+This application specification is valid for products spec-   Diese Verarbeitungsspezifikation ist gültig für die nach
+ified in product specification 108-94020, which provides     Produktspezifikation     108-94020         spezifizierten
+a description of the electrical and mechanical properties    Produkte.
+of 2 through 18pos. connectors. Also see the current         In dieser Produktspezifikation sind die mechanischen
+relevant contact systems product and application spec-       und elektrischen Eigenschaften der 2 bis 18poligen
+ifications.                                                  Steckverbinder beschrieben. Außerdem sind die aktuell
+                                                             gültigen Produkt- und Verarbeitungsspezifikationen der
+                                                             Kontaktsysteme zu beachten.
+
+
+1.4      Product Group Drawing                               1.4      Produktgruppenzeichnung
+
+All connectors and accessories are shown in the current In der Produktgruppenzeichnung 1563709 sind alle
+product group drawing 1563709.                          bestellbaren Steckverbinder und deren Zubehör
+                                                        ersichtlich.
+
+
+
+
+                                                                                                              4 of 41
+                                                APPLICATION SPECIFICATION
+                                                  Verarbeitungsspezifikation
+                       Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                114-18756
+                       Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme       Rev. F1
+
+
+
+1.5        Contact Systems                                  1.5        Kontaktsysteme
+
+The connectors described in this specification are de-      Bei den in der Spezifikation beschriebenen Gehäusen
+signed for receiving AMP MCP* contacts with a “SWS”         kommen      AMP     MCP*      Kontakte   mit  „EDS“
+(single-wire-sealing-system). The maximal permitted         (Einzeldichtungssystem) zum Einsatz. Der maximal
+wire size depends on the contact system.                    zulässige Drahtgrößenbereich ist abhängig vom
+For more information about the contact system, see re-      Kontaktsystem.
+lated valid customer drawings.                              Nähere Informationen zum Kontaktsystem sind der
+                                                            gültigen Kundenzeichnung zu entnehmen.
+
+Performance information about the AMP MCP* contact
+systems and their applications are provided by the rel- Die Leistungsdaten der AMP MCP* Kontaktsysteme
+evant product and application specifications:           und Angaben zu deren Verarbeitung sind in den
+                                                        gültigen Produkt- und Verarbeitungsspezifikationen
+                                                        ersichtlich:
+
+AMP MCP 1.5K*
+                                                            AMP MCP 1.5K*
+      Customer drawing:                1241436
+      Product specification:           108-18716                  Kundenzeichnung:                1241436
+      Application specification:       114-18386                  Produktspezifikation:           108-18716
+                                                                  Verarbeitungsspezifikation:     114-18386
+TAB 1,6x0,6mm
+                                                            Flachstecker 1,6x0,6mm
+      Customer drawing:                1355055
+      Product specification (in work): 108-18331                  Kundenzeichnung:                  1355055
+      Application specification:       114-18082-1                Produktspezifikation (in Arbeit): 108-18331
+                                                                  Verarbeitungsspezifikation:       114-18082
+AMP MCP 2.8*
+                                                            AMP MCP 2.8*
+      Customer drawing:                1355036
+      Product specification:           108-18513-1                Kundenzeichnung:                1355036
+      Application specification:       114-18148-1                Produktspezifikation:           108-18513-0
+                                                                  Verarbeitungsspezifikation:     114-18148
+TAB 2,8x0,8mm
+                                                            Flachstecker 2,8x0,8mm
+      Customer drawing:                1355052
+      Product specification:           108-18063-1                Kundenzeichnung:                1355052
+      Application specification:       114-18051-1                Produktspezifikation:           108-18063
+                                                                  Verarbeitungsspezifikation:     114-18051
+AMP MCP 6.3/4.8K*
+                                                            AMP MCP 6.3/4.8K*
+      Customer drawing:                1241438
+      Product specification:           108-18718                  Kundenzeichnung:                1241438
+      Application specification:       114-18388                  Produktspezifikation:           108-18718
+                                                                  Verarbeitungsspezifikation:     114-18388
+TAB 5,8x0,8mm
+                                                            Flachstecker 5,8x0,8mm
+      Customer drawing:                1241895
+      Product specification:           108-18064-1                Kundenzeichnung:                1241895
+      Application specification:       114-18052                  Produktspezifikation:           108-18064
+                                                                  Verarbeitungsspezifikation:     114-18052
+
+
+
+
+                                                                                                                5 of 41
+                                             APPLICATION SPECIFICATION
+                                               Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+
+
+
+2.       Product Description                             2.       Produktdarstellung
+
+2.1      Socket Housing                                  2.1      Buchsengehäuse
+
+                                                     In den Abbildungen 2.1.1 und 2.1.2 sind beispielhaft
+Two housing versions (3 and 7pos. version) are shown zwei Gehäusevarianten (3- und 7polige Variante)
+as examples in figures 2.1.1 and 2.1.2.              dargestellt.
+
+Delivery condition:                                    Anlieferzustand:
+The slide and the secondary locking device of the      Der Schieber und die zweite Kontaktsicherung des
+socket housing are delivered in the pre-locked posi-   Buchsengehäuses befinden sich bei Auslieferung in der
+tion.                                                  Vorraststellung.
+                                                       Sollten Buchsengehäuse angeliefert werden, deren
+Dislocated devices are not deemed a fault. They        Schieber oder zweite Kontaktsicherung nicht in
+should be relocated into the pre-locked position per   Vorraststellung sind, stellt dies kein Mangel dar.
+figure 3.2.2.1.                                        In diesem Fall muss der Schieber / die zweite
+                                                       Kontaktsicherung in wieder in die Vorraststellung
+There is and audible feedback click when the device is gebracht werden (s. Abbildung 3.2.2.1).
+located into its locked position                       Das Erreichen der Raststellung wird haptisch und durch
+                                                       ein „Klickgeräusch“ signalisiert.
+
+
+
+
+Figure / Abbildung 2.1.1                                       Figure / Abbildung 2.1.2
+3pos. socket housing / 3pol. Buchsengehäuse                    7pos. socket housing / 7pol. Buchsengehäuse
+
+                                                                                                        6 of 41
+                                             APPLICATION SPECIFICATION
+                                               Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+
+2.2      Tab Housing                                     2.2      Flachsteckergehäuse
+
+Two housing versions (16pos. housing with flange and In den Abbildungen 2.2.1 und 2.2.2 sind exemplarisch
+12pos. housing with coupling) are shown as examples zwei Gehäusevarianten (16polig mit Flansch und
+in figures 2.2.1 and 2.2.2.                          12polig für Kupplung) dargestellt.
+
+Delivery condition:                                    Lieferzustand:
+The secondary locking device of the tab housing is de- Die         zweite        Kontaktsicherung         des
+livered in the pre-locked position.                    Flachsteckergehäuses befindet sich ebenfalls bei
+                                                       Auslieferung in der Vorraststellung.
+Dislocated devices are not deemed a fault. They        Sollten      Flachsteckergehäuse       mit     zweiter
+should be relocated into the pre-locked position per   Kontaktsicherung angeliefert werden, die nicht in
+figure 3.2.2.2.                                        Vorraststellung sind, so stellt auch dies kein Mangel
+                                                       dar.
+There is and audible feedback click when the device is In diesem Fall muss die zweite Kontaktsicherung in
+located into its locked position                       seine Vorraststellung gebracht werden (s. Abbildung
+                                                       3.2.2.2).
+                                                       Das Erreichen der Raststellung wird haptisch und durch
+                                                       ein „Klickgeräusch“ signalisiert.
+
+
+
+
+Figure / Abbildung 2.2.1                                          Figure / Abbildung 2.2.2
+16pos. flange / 16pol. Flansch                                    12pos. coupling / 12pol. Kupplung
+
+                                                                                                        7 of 41
+                                           APPLICATION SPECIFICATION
+                                             Verarbeitungsspezifikation
+                  Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                  Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+
+2.3     Accessories                                    2.3      Zubehör
+
+Required accessories are shown in figure 2.3.1- In den nächsten Abbildungen wird das verfügbare
+2.3.3.2).                                       Zubehör dargestellt (s. Abbildung 2.3.1-2.3.3.2).
+
+For further information see product group drawing P/N Weitere   Informationen  finden  sie          auf   der
+1563709.                                              Produktgruppenzeichnung P/N 1563709.
+
+
+
+
+                                         Figure / Abbildung 2.3.1
+                                          Accessories / Zubehör
+
+
+
+
+                                                                                                      8 of 41
+                                            APPLICATION SPECIFICATION
+                                              Verarbeitungsspezifikation
+                   Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                   Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+2.3.1   Fixing Slide for Flange Tab Housing             2.3.1    Befestigungsschieber für
+                                                                 Flanschgehäuse
+
+For mounting of tab housings with flanges, different Zur Befestigung der Flachsteckergehäuse mit Flansch
+slide variants for different wall–thicknesses are availa- stehen   Befestigungsschieber    für   verschiedene
+ble see figure 2.3.1.1.                                   Wandstärken zur Verfügung (s. Abbildung 2.3.1.1).
+
+For further information see product group drawing Weitere   Informationen  finden   sie              auf   der
+1563709.                                          Produktgruppenzeichnung Nr. 1563709.
+
+
+
+
+                                       Figure / Abbildung 2.3.1.1
+                                       Fixing slide / Befestigungsschieber
+
+
+
+
+                                                                                                       9 of 41
+                                              APPLICATION SPECIFICATION
+                                                Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+2.3.2    Covers                                           2.3.2    Kappen
+
+Covers are available in different variants.               Es stehen Kappen in verschiedenen Ausführungen zur
+                                                          Verfügung.
+
+Figure 2.3.2.1 and 2.3.2.2 shows 90° and 180° versions In Abbildung 2.3.2.1 und 2.3.2.2 sind die 90° und 180°
+                                                       Kappen dargestellt.
+For further information see product group drawing
+1563709.                                               Weitere    Informationen    finden    sie    auf   der
+                                                       Produktgruppenzeichnung Nr. 1563709.
+
+
+
+
+                                    Figure / Abbildung 2.3.2.1
+                                    Cover 90° / Kappe 90°
+
+
+
+
+                                    Figure / Abbildung 2.3.2.2
+                                    Cover 180° / Kappe 180°
+
+
+
+
+                                                                                                        10 of 41
+                                             APPLICATION SPECIFICATION
+                                               Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+2.3.3   Protection Caps                                   2.3.3   Schutzkappen
+
+Protection caps are available for tab housings, tab       Schutzkappen sind für Flachsteckergehäuse,
+headers and socket housings (s. figures 2.3.3.1-          Messerleisten und Buchsengehäuse verfügbar (s.
+2.3.3.2).                                                 Abb. 2.3.3.1-2.3.3.2).
+Protection caps provide water and dust proofing to IP67   Die Schutzkappen sind wasser- und staubdicht (IP67 /
+/ IP69k.                                                  IP69k).
+
+For further information see product group drawing no. Weitere   Informationen  finden   sie           auf   der
+1563709.                                              Produktgruppenzeichnung Nr. 1563709.
+
+
+
+
+                       Figure / Abbildung 2.3.3.1
+                       Protection cap for socket housing / Schutzkappe für Buchsengehäuse
+
+
+
+
+                       Figure / Abbildung 2.3.3.2
+                       Protection cap for tab housing and tab header /
+                       Schutzkappe für Flachsteckergehäuse und Messerleiste
+
+
+
+
+                                                                                                       11 of 41
+                                              APPLICATION SPECIFICATION
+                                                Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme       Rev. F1
+
+3.       Application Description                           3.       Verarbeitungshinweise
+
+3.1      Loading Housings with Contacts                    3.1      Bestücken der Gehäuse mit Kontakten
+
+3.1.1    Socket Housing                                    3.1.1    Buchsengehäuse
+
+Contacts can only be inserted when the secondary lock-     Die Kontaktbestückung ist nur bei in Vorraststellung
+ing device is in the pre-locked position (see chapter      befindlicher zweiter Kontaktsicherung (s. Abschnitt 3.2)
+3.2).                                                      möglich.
+Correct orientation of the contacts as shown in Figure     Auf richtige Orientierung der Kontakte gemäß
+3.1.1.1 must be ensured.                                   Abbildung 3.1.1.1 ist zu achten.
+If the orientation is incorrect, the contacts cannot be    Ist diese nicht gegeben, stößt der Kontakt bereits im
+fully inserted. This will cause the crimp area protrudes   Bereich der zweiten Kontaktsicherung an und der
+from the housing.                                          gesamte Crimpbereich ragt aus dem Gehäuse heraus.
+                                                           Ist die Orientierung korrekt, wird die Verrastung der
+Is the orientation correct, the locking of the contacts in Kontakte durch ihr Anschlagen in den Kammern und ein
+the cavity will be confirmed by an audible click. Addi- metallisches „Klick”-Geräusch signalisiert. Danach
+tionally the contact crimps and single wire seals are lo- befinden sich die Kontakte inkl. Crimps und
+cated completely in the cavity.                            Einzeldichtungen vollständig in den Kammern.
+
+Note:                                                      Hinweis:
+This is also valid for AMP MCP* 6.3/4.8 contacts.          Dies gilt auch für AMP MCP* 6.3/4.8 Kontakte.
+
+
+
+ AMP MCP*2.8               AMP MCP*1.5                          AMP MCP*2.8                AMP MCP*1.5
+
+
+
+
+        Figure / Abbildung 3.1.1.1                                 Figure / Abbildung 3.1.1.2
+Contact loading into a 7pos. socket housing.
+Bestückung der Gehäuse mit Kontakten, gezeigt am Beispiel des 7pol. Buchsengehäuses.
+
+
+
+
+                                                                                                           12 of 41
+                                               APPLICATION SPECIFICATION
+                                                 Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme       Rev. F1
+
+3.1.2    Tab Housing                                      3.1.2     Flachsteckergehäuse
+
+Contacts can only be inserted if the secondary lock is in Die Kontaktbestückung ist nur mit in Vorraststellung
+the pre-lock position, see chapter 3.2.1.1                befindlicher zweiter Kontaktsicherung (s. Abschnitt
+                                                          3.2.1.1) möglich.
+The steps are the same as described in “Loading of Die           Montageschritte    sind    gleich   wie     beim
+Socket Housings” see chapter 3.1.1.                       Buchsengehäuse erläutert (s. Abschnitt 3.1.1).
+
+Note:                                                     Hinweis:
+This is also valid for 5.8x0.8 tab contacts.              Dies gilt auch für Flachstecker 5.8x0.8.
+
+
+
+
+   Flachstecker 2.8x0.8                                        Flachstecker 2.8x0.8
+                               Flachstecker 1.6x0.6
+                                                                                               Flachstecker 1.6x0.6
+
+
+
+
+        Figure / Abbildung 3.1.2.1                                Figure / Abbildung 3.1.2.2
+Contact loading into a 7pos. tab housing.
+Bestückung der Gehäuse mit Kontakten, gezeigt am Beispiel des 7poligen Flachsteckergehäuse.
+
+
+
+
+                                                                                                           13 of 41
+                                               APPLICATION SPECIFICATION
+                                                 Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme       Rev. F1
+
+
+
+3.2      Secondary Locking Device                            3.2     Zweite Kontaktsicherung
+
+3.2.1    Locking                                             3.2.1   Verriegelung
+
+The housings in this specification are equipped with a       Die Steckverbinder sind mit einer unverlierbar
+captive pre-assembled secondary locking device.              befestigten zweiten Kontaktsicherung ausgestattet.
+The secondary locking device provides an additional re-      Diese bietet eine zusätzliche Rückhaltekraft für die
+taining force for the terminals if the primary lock fails.   Kontakte beim Versagen der Primärverriegelung.
+Delivery state is the pre-locked position.                   Der Anlieferungszustand ist die Vorraststellung.
+In this position the contacts can be loaded (see chapter     In dieser Position werden die Gehäuse mit den
+3.1). After that the secondary locking device has to be      Kontakten (s. Abschnitt 3.1) bestückt. Danach wird die
+moved manually (tab housings) with the help of a simple      zweite        Kontaktsicherung         von       Hand
+aid or tool (e.g. a screwdriver TE PN 3-1579018-8) into      (Flachsteckergehäuse) bzw. unter Verwendung eines
+the final locked position (see figure 3.2.1.1).              einfachen Hilfsmittels bzw. -werkzeuges (z.B. eines
+Reaching the correctly locked position is signalized by      Schraubendrehers TE PN 3-1579018-8) in die
+an audible click sound.                                      Endraststellung gedrückt (siehe Abb. 3.2.1.1). Das
+                                                             Erreichen der Endraststellung wird haptisch und durch
+                                                             ein „Klickgeräusch“ signalisiert.
+Note:
+The secondary locking device does not stringently de-     Hinweis:
+tect the correct position of the terminal in the cavity.  Die zweite Kontaktsicherung erkennt nicht zwingend
+Correct contact location must be assured before the       die korrekte Position des Kontaktes in der Kammer.
+secondary locking device is activated.                    Bevor die zweite Kontaktsicherung betätigt wird, muss
+                                                          sichergestellt werden, dass sich die Kontakte in
+                                                          korrekter     Position     befinden      und     deren
+Only if both secondary locking devices (receptacle and Primärverriegelungen eingerastet sind.
+tab side) are in the closed position can the connector be Nur wenn sich die zweiten Kontaktsicherungen beider
+mated (Poka-Yoke-Feature).                                Kupplungspartner in Endraststellung befinden, kann die
+                                                          Steckverbindung geschlossen werden (Poka Yoke-
+                                                          Merkmal).
+
+
+                            2
+
+
+
+
+             1
+             1
+
+
+
+
+                                       Secondary locking device (yel-
+                                       low, pre-locked position)
+                                       Zweite Kontaktsicherung (gelb,
+                                       Vorraststellung)
+                                            Figure / Abbildung 3.2.1.1
+
+                                                                                                          14 of 41
+                                              APPLICATION SPECIFICATION
+                                                Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems               114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme      Rev. F1
+
+3.2.2    Unlocking                                          3.2.2   Entriegelung
+
+A suitable screwdriver has to be inserted into the pro-     Zur Entriegelung der zweiten Kontaktsicherung ist ein
+vided recess (see figures 3.2.2.1, 3.2.2.2) to unlock the   Schraubendreher oder ähnliches mit geeigneter Klinge
+secondary locking device. With a small force, the lock-     in die vorgesehenen Öffnungen (s. Abb. 3.2.2.1,
+ing device can be moved into the pre-locked position.       3.2.2.2) einzuführen. Durch sanften Druck gelangt die
+                                                            Kontaktsicherung in die Vorraststellung.
+
+
+
+         2
+
+
+
+                                                                                   Pre-locked pos.
+  Locked-position                                                                  Vorraststellung
+  Endraststellung
+                                    1
+
+
+
+
+                         3
+
+
+
+
+                                             Figure / Abbildung 3.2.2.1
+
+
+
+                                                             Pre-locked pos.
+                                                             Vorraststellung
+
+
+                             2      Locked-position
+                                    Endraststellung
+
+
+
+
+         1
+
+
+
+
+                                        3
+
+
+
+
+                                             Figure / Abbildung 3.2.2.2
+
+
+
+
+                                                                                                         15 of 41
+                                             APPLICATION SPECIFICATION
+                                               Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                  114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme         Rev. F1
+
+3.3      Insertion of Cavity Plugs                       3.3      Montage von Blindstopfen
+
+Un-used cavities have to be closed with cavity plugs. Zum         Verschließen     von      nicht    benötigten
+Part numbers of the cavity plugs are shown on the con- Kontaktkammern müssen Blindstopfen verwendet
+tact drawings or in the specification of the contact.    werden. Die Teilenummern der Blindstopfen sind auf
+                                                         den Kontaktzeichnungen oder in den Spezifikationen
+                                                         der Kontakte aufgeführt.
+The cavity plug can be assembled manually or with an Die Montage der Blindstopfen kann von Hand oder mit
+auxiliary tool. The defined insertion depth of 1+3mm has Hilfswerkzeugen erfolgen. Die festgelegte Eindrücktiefe
+to be met (see figure 3.3.3.2).                          von 1+3mm muss eingehalten werden (siehe Abbildung
+During assembly process pay attention to avoid damag- 3.3.3.2). Bei der Montage ist darauf zu achten, dass die
+ing the sealing lips.                                    Dichtlamellen nicht beschädigt werden.
+The insertion direction of the cavity plugs is shown in Die Einsteckrichtung der Blindstopfen wird in Abbildung
+figure 3.3.3.1.                                          3.3.3.1 gezeigt.
+
+
+
+
+                                                 Figure / Abbildung 3.3.3.1
+
+
+
+
+            Cavity / Kammer:                                                         Cavity / Kammer:
+            AMP MCP 1.5K*                                                             AMP MCP 2.8*
+            (for example / als                                                       (for example / als
+                 Beispiel)                                                                Beispiel)
+
+
+
+
+                                                 Figure / Abbildung 3.3.3.2
+
+                                                                                                           16 of 41
+                                              APPLICATION SPECIFICATION
+                                                Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                 114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme        Rev. F1
+
+3.4      Extracting Contacts from the                       3.4      Ausdrücken der Kontakte aus den
+         Housings                                                    Gehäusen
+
+3.4.1    Socket Housing                                     3.4.1    Buchsengehäuse
+
+The secondary locking device must be in the pre-locked      Zum Ausdrücken von Kontakten muss sich die zweite
+position before extracting contacts.                        Kontaktsicherung in Vorraststellung befinden.
+See the application specification of contact for extract-   Geeignete Entriegelungs- bzw. Ausdrückwerkzeuge
+ing tool details.                                           sind der Verarbeitungsspezifikation der Kontakte zu
+The blades of the tool have to be inserted from the con-    entnehmen.
+nection side into the 2 slots of the contact cavity until   Die Klingen des Werkzeuges werden von der
+they stop (see figure 3.4.1.1); the contact then be un-     Kontaktierungsseite in die 2 Schlitze der betreffenden
+locked.                                                     Kontaktkammer bis zum Anschlag eingeschoben (s.
+The tool remains in position and the contact can now be     Abbildung 3.4.1.1); der Kontakt wird dadurch entriegelt.
+extracted by pulling on the cable.                          Das Werkzeug verbleibt in dieser Stellung und der
+                                                            Kontakt kann nun durch Ziehen an der Leitung
+                                                            entnommen werden.
+
+Note:                                                       Hinweis:
+Do not pull the cable before unlocking the contact. By      Keinesfalls darf vor der Kontaktentriegelung an der
+pushing the cable gently against the cable release di-      Leitung gezogen werden; durch leichtes Drücken der
+rection, the unlocking procedure will be easier, because    Leitung entgegen der Kabelabgangsrichtung hingegen
+the contact lances will not be restricted by the housing.   wird die Entriegelung erleichtert.
+
+
+
+
+“Sec. Lock” in pre-locked position.
+Zweite      Kontaktsicherung      in
+Vorraststellung.
+
+
+                                           Figure / Abbildung 3.4.1.1
+
+
+
+
+                                                                                                           17 of 41
+                                             APPLICATION SPECIFICATION
+                                               Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+3.4.2   Tab Housing                                      3.4.2    Flachsteckergehäuse
+
+The extracting steps are the same as described in “Ex- Die Vorgehensweise ist die gleiche, wie beim
+tracting contacts from the Socket Housing”. See chap- Ausdrücken der Kontakte aus dem Buchsengehäuse
+ter 3.4.1.                                             (s. Abschnitt 3.4.1).
+
+
+
+
+“Sec. Lock” in pre- locked position.
+Zweite      Kontaktsicherung       in
+Vorraststellung.
+
+
+                        Figure / Abbildung 3.4.2.1
+                        Example: Extracting of a contact with extracting device.
+                        Beispiel: Ausdrücken des Kontakts mit Entriegelungswerkzeug.
+
+
+
+
+                                                                                                       18 of 41
+                                                 APPLICATION SPECIFICATION
+                                                   Verarbeitungsspezifikation
+                       Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                   114-18756
+                       Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme          Rev. F1
+
+3.5        Connector Mating & Un-mating                        3.5        Stecken & Lösen des Steckverbinders
+3.5.1      Connector Mating                                    3.5.1      Stecken des Steckerverbinders
+The connectors described in this specification are Die in dieser Spezifikation beschriebenen Gehäuse
+equipped with three protection features.           besitzen drei Steckschutz-Mechanismen.
+•     Coding and polarization                                  •     Abfrage Kodierung und Polarisierung
+      Correct polarization and coding must be chosen for             Auf richtige Polarisierung und Kodierung mit dem
+      the counterpart see figure 3.5.1 or the customer               Gegenstück ist zu achten (s. Abb. 3.5.2 oder
+      drawing.                                                       Kundenzeichnung).
+      Every connector group (for example of group B                  Damit die unterschiedlichen Polzahlen einer
+      4pos. and 6pos.) has its own individual polarisation           Steckergruppe z.B. aus der Gruppe B (4pol. und
+      rib for each number of ways. Because of this, it is            6pol.) nicht falsch aufgesteckt werden können,
+      not possible to mate a 4pos. socket housing into a             besitzt    jede    Polzahl     eine    individuelle
+      6pos. tab housing or interface.                                Polarisierungsrippe. Hierdurch wird verhindert,
+                                                                     dass z.B. ein 4pol. Buchsengehäuse auf eine(n)
+                                                                     6pol. Flachstecker / Messerleiste gesteckt werden
+                                                                     kann.
+•     Position control of the secondary locking device
+                                                               •     Abfrage Position der zweiten Kontaktsicherung:
+      If the secondary locking device is not in the locked
+      position, the connectors cannot be mated with the              Im Fall, dass die zweite Kontaktsicherung nicht
+      regular force. The correct position of the contacts            (vollständig) endverrastet ist, lassen sich die
+      must be controlled. Only when the secondary lock-              Gehäuse nicht oder nur mit erheblich erhöhtem
+      ing device is locked completely, the mating can /              Kraftaufwand ins Gegenstück einführen. Es ist der
+      should be done.                                                korrekte Sitz der Kontakte zu prüfen. Erst wenn sich
+                                                                     die zweite Kontaktsicherung vollständig verriegeln
+      To ensure an unambiguous assignment of the con-
+                                                                     lässt, kann/darf die Steckung erfolgen. Um eine
+      nectors witch each other, the housings are
+                                                                     eindeutige     Zuordnung      der    Steckverbinder
+      equipped with coding variants. This avoid a wrong
+                                                                     untereinander zu gewährleisten, sind die Gehäuse
+      connection (see Figure 3.5.1).
+                                                                     mit Kodierungsvarianten ausgestattet.
+      Coding (A/B/C/D) is visible by colour, and physical
+                                                                     Hierdurch wird das Fehlstecken vermieden (s. Abb.
+      by coding ribs.
+                                                                     3.5.1).
+                                                                     Die Kodierung (A/B/C/D) erfolgt optisch (farblich)
+                                                                     und mechanisch (Kodierungsrippen).
+•     Position control receptacle housing to counterpart
+      The receptacle connectors have a slide as a mat- •             Abfrage Position Buchsenstecker zu Gegenstecker
+      ing and un-mating assist, which is in the pre-locked           Die Buchsenstecker besitzen als Steck- und
+      position as delivered.                                         Ziehhilfe einen Schieber, der sich im Lieferzustand
+      The slide is retained by hooks in the pre-locked po-           in der Vorraststellung befindet.
+      sition. Without the counterpart the slide cannot be            Der Schieber wird von Rasthaken in der
+      actuated with normal force                                     Vorraststellung gehalten        und kann ohne
+                                                                     Gegenstück nicht bzw. nur mit unzulässig hohem
+      Only after the connector is offered up to the coun-            Kraftaufwand betätigt werden.
+      terpart until it stops and is held in this position by         Erst wenn der Buchsenstecker bis zum Anschlag
+      sealing friction, is the slide unlocked. Now the slide         auf das Gegenstück aufgesteckt wurde und in
+      can be actuated and mating completed see Figure                dieser Position gehalten wird (gegen die Federkraft
+      3.5.2.                                                         der Dichtung!), wird der Schieber durch das
+                                                                     Gegenstück freigegeben. Jetzt kann der Schieber
+                                                                     betätigt werden und die Steckverbindung wird
+                                                                     vollständig geschlossen (s. Abbildung 3.5.2).
+      Pre-mating for test purposes etc. is not permitted.
+                                                                     Zusätzliche Steckungen (z. B. bei der elektrischen
+                                                                     Prüfung) vor der letztendlichen Steckung am
+                                                                     Einsatzort sind zu vermeiden.
+
+
+
+
+                                                                                                                19 of 41
+                                   APPLICATION SPECIFICATION
+                                     Verarbeitungsspezifikation
+          Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+          Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+
+Code. A         Code. B              Code. C                Code. D
+                                                                               Coding ribs
+                                                                               Kodierungsrippen
+
+
+                                                                               Polarisation rib
+                                                                               Polarisierungsrippe
+
+
+
+                                                                               Coding ribs and
+                                                                               grooves
+                                                                               Kodierungsrippen
+                                                                               und Nut
+
+
+                                                                               Polarisation groove
+                                                                               Polarisierungs- Nut
+
+
+
+
+                                Figure / Abbildung 3.5.1
+                Exemplarily: 4Pos. controlling of coding and polarisation.
+                Beispielhaft: 4Pol. Abfrage Kodierung und Polarisierung.
+
+
+
+                 Step / Schritt 1                             Step / Schritt 2
+           Unlock the slide by pushing                Keep the connector pushed and
+            the receptacle connector                          close the slide
+            Schieber entriegeln durch                 Buchsenstecker gedrückt halten
+                 Aufstecken des                          und Schieber betätigen
+                Buchsensteckers
+
+
+
+
+                                 Figure / Abbildung 3.5.2
+
+
+
+
+                                                                                             20 of 41
+                                               APPLICATION SPECIFICATION
+                                                 Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme       Rev. F1
+
+3.5.2    Connector Un-mating                                  3.5.2   Lösen des Steckverbinders
+The slide has to be returned to the pre-locked position       Zum Lösen der Steckverbindung wird der Schieber
+to disconnect the connector. The use of a simple aid or       wieder in Vorraststellung gebracht. Der Einsatz eines
+tool (e.g. a screwdriver - see figure 3.5.2.1 or a small      einfachen Hilfsmittels bzw. -werkzeuges (z.B. eines
+wrench with max. wrench size 8 - see figure 3.5.2.2) can      Schraubendrehers - s. Abbildung 3.5.2.1 oder eines
+assist this operation. A mechanical stop and a soft           Gabelschlüssel mit max. Schlüsselweite 8 - s.
+“click” noise indicate that the pre-locked position is        Abbildung 3.5.2.2) erleichtert den Vorgang. Das
+reached.                                                      Erreichen der Vorraststellung wird durch einen
+                                                              Anschlag und ein leichtes „Klick“-Geräusch der
+Note:                                                         Verrastung signalisiert.
+Depending on the aging condition and degree of dirt           Hinweis:
+pollution of the connector the disconnection must be fa-      Abhängig        vom        Alterungszustand       und
+cilitated carefully.                                          Verschmutzungsgrad des Steckverbinders ist das
+A high exertion of force leads to a breakage of the lock-     Öffnen mit Hilfswerkzeugen vorsichtig durchzuführen.
+ing slide.                                                    Ein zu hoher Kraftaufwand führt zum Bruch des
+If the connection is very dirty, cleaning for instance with   Verriegelungsschiebers.
+a high pressure cleaner is necessary to enable discon-        Damit auch bei stärkerer Verschmutzung ein
+nection without damage.                                       beschädigungsfreies Entkuppeln möglich ist, muss
+                                                              zuvor die Steckverbindung z.B. mit einem
+                                                              Hochdruckreiniger gereinigt werden.
+
+
+
+
+                                       Pull here with thumb and fingers.
+                                       Mit Daumen u. Fingern hier ziehen.
+
+
+
+                                               Figure / Abbildung 3.5.2.1
+
+
+
+
+                                               Figure / Abbildung 3.5.2.2
+                                                                                                           21 of 41
+                                                  APPLICATION SPECIFICATION
+                                                    Verarbeitungsspezifikation
+                         Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                         Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+   3.5.3      Connector Mating & Un-mating under              3.5.3    Stecken & Lösen des Steckverbinders
+              load                                                     unter Last
+
+   Connector Mating & Un-mating under load is not per-        Stecken & Lösen des Steckverbinders unter Last ist
+   mitted.                                                    nicht zulässig.
+
+
+   3.6        Mounting Options of Tab Housings                3.6      Befestigungsmöglichkeiten der
+                                                                       Flachsteckergehäuse
+
+   Depending on design, the tab housings are intended for Je nach Ausführung sind die Flachsteckergehäuse für
+   the following types of mounting:                       folgende Befestigungsmöglichkeiten vorgesehen:
+
+
+   3.6.1      Housings without Flange                         3.6.1    Gehäuse ohne Flansch
+
+   The tab housings without flange can be fixed with differ- Die Flachsteckergehäuse ohne Flansch können auf 2
+   ent methods.                                              Arten befestigt werden:
+       1. With a cable tie see Abb. 3.6.1.1                      1. Mit einem Kabelbinder (s. Abb. 3.6.1.1)
+       2. With a Raymond clip see Abb. 3.6.1.2.                  2. Mit einem Raymond Clip (s. Abb. 3.6.1.2).
+
+   Attention:                                                 Achtung:
+   Fixation with clip is only possible in groups A/ B/ C!     Die Befestigung mit Clip ist nur bei Gruppe A/ B /C
+                                                              möglich!
+
+
+
+
+                                                                                                    Raymond Clip
+
+
+
+
+Cable tie
+Kabelbinder
+
+
+
+
+                      Figure / Abbildung 3.6.1.1                            Figure / Abbildung 3.6.1.2
+         Mounting with cable tie / Montage mit Kabelbinder            Mounting with clip / Montage mit Clip
+
+
+
+
+                                                                                                              22 of 41
+                                               APPLICATION SPECIFICATION
+                                                 Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme       Rev. F1
+
+3.6.1.1 Usage of a Fixing Clip                               3.6.1.1 Verwendung eines Befestigungs-Clips
+
+In case of using a Raymond Clip to attach the connector      Bei Verwendung eines Raymond Clips für die
+(s. figure 3.6.1.3), it should be noted that vibration re-   Befestigung (s. Abbildung 3.6.1.3), sollte beachtet
+sistance is reduced.                                         werden, dass sich die Vibrationsbeständigkeit
+To optimize vibration resistance we recommend to keep        reduziert.
+the binding of the cables and or the corrugated tube en-     Um der reduzierten Vibrationsbeständigkeit entgegen
+casing them) as short as possible (<100mm).                  zu wirken wird empfohlen, die Anbindung der
+Then a clamp, cable tie or similar can be used.              abgehenden Kabel (bzw. das umschließende Wellrohr
+                                                             o.ä.), so kurz wie möglich zu halten (<100mm).
+                                                             Dazu kann eine Schelle, ein Kabelbinder oder ähnliches
+                                                             verwendet werden.
+Note:
+Only for chassis applications; not for engine/gear box       Hinweis:
+or similar applications!                                     Nur für Fahrgestell-Anwendungen o.ä. geeignet; nicht
+                                                             für Motor-/Getriebeanbau o.ä.!
+
+
+
+
+„Raymond Clip“
+
+
+
+
+                                          Figure / Abbildung 3.6.1.3
+
+
+
+
+                                                                                                          23 of 41
+                                                  APPLICATION SPECIFICATION
+                                                    Verarbeitungsspezifikation
+                        Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                  114-18756
+                        Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme         Rev. F1
+
+3.6.2       Housing with Flange                                  3.6.2   Gehäuse mit Flansch
+
+Two styles of cut offs are possible for flange housings Für        Flanschgehäuse            sind          zwei
+(s. figure 3.6.2.1):                                    Befestigungsausschnitte möglich (s. Abb. 3.6.2.1):
+
+•       Cut off symmetric                                        •   Befestigungsausschnitt symmetrisch
+•       Cut off with polarisation                                •   Befestigungsausschnitt mit Polarisierung
+
+Fixation is achieved with a slide. The mounting steps            Die      Befestigung       erfolgt  mit      einem
+with slide are shown in figure 3.6.2.2.                          Befestigungsschieber. Die Montageschritte werden in
+                                                                 Abbildung 3.6.2.2 dargestellt.
+
+Notices:                                                         Hinweise:
+
+    -      If an orientation of the connector is necessary,          -   Ist eine Orientierung des Steckers erforderlich,
+           it can be achieved by a cut out with polarisation.            kann durch den Befestigungsausschnitt mit
+           For details see the relevant customer drawing.                Polarisation die Orientierung vorgegeben
+    -      An axial seal which slipped out of the groove                 werden. Einzelheiten sind der jeweiligen
+           during transport or handling (s. figure 3.6.2.3) is           Kundenzeichnung zu entnehmen.
+           not deemed a fault, but it must be put in the cor-        -   Sollte die Axialdichtung durch Transport oder
+           rect position again before mounting the con-                  Handhabung aus der Nut gerutscht sein (s.
+           nector. In doing so, the seal has to rest evenly              Abb. 3.6.2.3), stellt dies kein Mangel dar. Sie
+           on the flange (s. figure 3.6.2.4) and the holding             muss dann allerdings vor der Montage des
+           elements of the seal must be placed equally in                Steckers wieder in die korrekte Lage gebracht
+           the groove of the housing.                                    werden. Die Dichtung liegt dabei gleichmäßig
+                                                                         auf dem Flansch auf (vergl. Abb. 3.6.2.4) und
+                                                                         die Hintergriffe der Dichtung befinden sich
+                                                                         gleichmäßig in der Nut des Gehäuses.
+
+
+
+
+                                              Figure / Abbildung 3.6.2.1
+                              Alternative Cut Offs / Alternative Befestigungsausschnitte
+
+
+
+
+                                                                                                                24 of 41
+                                   APPLICATION SPECIFICATION
+                                     Verarbeitungsspezifikation
+          Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                114-18756
+          Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme       Rev. F1
+
+
+
+
+                                                               Step
+                                                               Schritt
+                                                                         2
+Step
+Schritt    1
+
+
+
+                                                                Or                          Mounted
+                                                                oder                        montiert
+
+
+
+
+            Pivoting
+            possible
+                                                               Step
+            Einschwenken
+                                                               Schritt
+                                                                         2
+            möglich
+
+
+
+                           Figure / Abbildung 3.6.2.2
+  Mounting Steps of Housings with Flange / Montageschritte der Flanschgehäuse
+
+
+
+
+                              Figure / Abbildung 3.6.2.3
+      Axial seal slipped out of the groove / Axialdichtung aus der Nut gerutscht
+
+
+
+
+                                                                                                25 of 41
+                                            APPLICATION SPECIFICATION
+                                              Verarbeitungsspezifikation
+                   Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                   Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+3.6.2.1 Installation Position                           3.6.2.1 Einbaulage
+
+If a sealing-function is required, the location of the Sollte eine Dichtfunktion gefordert sein, muss der
+flange with the axial seal must be in the dry side (pro- Flansch mit Axialdichtung auf der trockenen Seite
+tection against high pressure water jet / s. figure verbaut sein (Dampfstrahlschutz / s. Abb. 3.6.2.4).
+3.6.2.4).
+
+
+
+
+                                                                           Wet Area
+                                                                           Nassbereich
+
+
+
+
+                                                                           Dry Area
+        Axial-Seal                                                         Trockenbereich
+        Axialdichtung
+
+
+
+                                        Figure / Abbildung 3.6.2.4
+
+
+
+
+The preferred mounting direction of the fixing slide is Die      bevorzugte         Montagerichtung       des
+shown in figure 3.6.2.5.                                Befestigungsschiebers     ist in Abbildung     3.6.2.5
+                                                        dargestellt.
+
+
+
+
+        1                                                      2
+
+
+
+
+                                         Figure / Abbildung 3.6.2.5
+
+
+
+
+                                                                                                      26 of 41
+                                                APPLICATION SPECIFICATION
+                                                  Verarbeitungsspezifikation
+                      Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                 114-18756
+                      Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme        Rev. F1
+
+3.6.2.2 Mounting of Fixing Slide                              3.6.2.2 Montage des Befestigungsschiebers
+
+At the beginning of mounting, a tilt of max. ±15° is al-      Zu Beginn der Schiebermontage ist eine Schiefstellung
+lowed to find the right track (s. figure 3.6.2.6).            von max. ±15° bis zum Anschnäbeln und Finden der
+When the slide is engaged by approx. 5-10mm in the            Führung erlaubt (s. Abbildung 3.6.2.6). Wenn der
+housing, it may only be pushed into the locked position       Schieber ca. 5-10mm eingeführt worden ist, darf er
+with a tilt of max. ±2°.                                      jedoch nur noch in einer Schiefstellung von max. ±2° bis
+                                                              zur Endverrastung eingeschoben werden.
+
+
+
+
+                             max. ± 15°
+
+
+
+
+                                                                                                             max. ± 2°
+                                                                                       Ca. 5 - 10mm
+   1                                                 2
+
+
+
+
+                             3
+
+
+
+                                             Figure / Abbildung 3.6.2.6
+
+
+
+
+Wrong mounting:                                               Falsche Montage:
+If the slide assembly on the tab housing is attempted with    Wenn der Schieber zu schräg eingeführt wird, trifft die
+a large tilt, the guiding grooves will not find the guiding   Führungsrippe nicht die Führungsnut. Dies führt zu
+ribs of the tab housing. This will lead to deformation (ex-   einer      Verformung          (Aufweitung)        des
+panding) of the slide, see figure 3.6.2.7.                    Befestigungsschiebers (s. Abbildung 3.6.2.7).
+The slide will break if excessive force is applied.           Wenn jetzt mit erhöhtem Kraftaufwand versucht wird,
+                                                              denn Schieber in Endraststellung zu schieben, bricht er.
+
+
+
+
+                                                                                                             27 of 41
+                                          APPLICATION SPECIFICATION
+                                            Verarbeitungsspezifikation
+                 Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                 Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+
+
+
+                              Crack
+                              Bruch
+
+
+
+
+       1                                                     2
+
+
+
+
+Guiding groove            Guiding rib
+Führungsnut               Führungsrippe
+
+
+                                      Figure / Abbildung 3.6.2.7
+
+
+
+
+                                                                                                    28 of 41
+                                               APPLICATION SPECIFICATION
+                                                 Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme       Rev. F1
+
+3.6.2.3 Note regarding the ice water shock per-               3.6.2.3 Hinweis zur Eiswasserschock-Fähigkeit
+        formance
+
+The tab housing with flange meets the ice-water shock         Die Flachsteckergehäuse mit Flansch erfüllen die
+requirements according to ISO 16750-4, 5.4.3 (see prod-       Eiswasserschock Anforderung nach ISO 16750-4, 5.4.3
+uct specification 108-94020).                                 (siehe Produktspezifikation 108-94020).
+Actual installation situations and / or conditions may dif-   Die realen Einbausituationen bzw. Einsatzbedingungen
+fer from test conditions.                                     können von den Testbedingungen abweichen.
+If the application have rigorous demands to the “ice wa-      Daher wird bei hohen Anforderungen an die
+ter shock” test, the axial seal must be supported (see        Eiswasserschock-Fähigkeit empfohlen, eine Abstützung
+Figure 3.6.3.2 and F).                                        der Axialdichtung einzubringen (siehe Abbildung 3.6.3.2
+The support can be implemented as a supporting rib or         und
+wall as shown in Figure 3.6.3.1.                              Abbildung 3.6.3.3). Die Abstützung kann z.B. wie
+                                                              gezeigt in Abbildung 3.6.2.1, als Element am
+                                                              Befestigungsausschnitt ausgeführt werden.
+
+
+
+
+                                           Figure / Abbildung 3.6.3.1
+
+
+
+
+                                           Figure / Abbildung 3.6.3.2
+
+
+
+
+                                                                                                           29 of 41
+                                  APPLICATION SPECIFICATION
+                                    Verarbeitungsspezifikation
+         Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                  114-18756
+         Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme         Rev. F1
+
+
+
+
+                              Figure / Abbildung 3.6.3.3
+
+
+
+                                                Dimension (mm)
+Group                                             Masse (mm)
+Gruppe
+                     L                     H                      A                        B
+
+  A                20.0                                          36.8                  28.8
+
+  B                22.5                                          46.6                  38.6
+
+  C                26.0                   4.0                    46.6                  38.6
+
+  D                35.5                                          46.6                  38.6
+
+  E                45.0                                          46.6                  38.6
+
+
+
+
+                                                                                                30 of 41
+                                              APPLICATION SPECIFICATION
+                                                Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems                    114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme           Rev. F1
+
+
+3.7      Covers                                             3.7      Abdeckkappen
+Wires, single-wire-seals and cavity plugs can be pro-       Um Leitungen, Einzeldichtungen und Blindstopfen vor
+tected from the environment and cleaning processes          Umwelt u. Reinigungseinflüssen zu schützen, sind
+with covers. Covers are available with 90° and 180° ca-     Abdeckkappen zu verwenden. Es stehen Kappen mit
+ble exits.                                                  90° und 180° Kabelabgang zur Verfügung.
+
+3.7.1    Mounting                                           3.7.1    Montage
+Offer the cover shell with the locking hooks to the hous-   Die Kappe wird mit der Schalenhälfte mit Rasthaken auf
+ing. It can then be fitted.                                 den Kragen aufgesetzt. Anschließend wird die zweite
+A mechanical stop and a soft “click” noise indicates that   Schalenhälfte beigeklappt. Die Kappe ist geschlossen,
+the cover is in place see figure 3.7.1.                     wenn ein leichtes „Klick“- Geräusch die Verrastung
+Ensure attention that all locking hocks are snapped-in      signalisiert (s. Abbildung 3.7.1). Es ist darauf zu achten,
+correctly.                                                  dass alle Rasthaken korrekt eingerastet sind.
+
+                                                            Hinweis:
+Notice:                                                     Die abgehenden Kabel (bzw. das diese umschließende
+Exiting cables up to 100mm long, and the corrugated         Wellrohr) müssen zusätzlich auf der Einheit
+tube encasing them have to be fixed to the same com-        (Baugruppe) befestigt werden, auf der der
+ponent with a cable tie or clamp.                           Steckverbinder montiert wird (nach max. 100mm
+                                                            gerader Länge).
+                                                            Dazu kann eine Schelle, ein Kabelbinder oder ähnliches
+                                                            verwendet werden.
+
+Excessive cable lengths under the cover are not permit- Überlange Leitungen sind unter der Abdeckkappe nicht
+ted!                                                    erlaubt!
+
+
+
+
+         1                                                           1
+
+
+
+
+                       2
+                                                                                     2
+
+
+                                    3
+                                                                                                  3
+
+
+
+
+Figure / Abbildung 3.7.1                                            Figure / Abbildung 3.7.1
+Mounting 90 ° cover / Montage 90° Kappe                             Mounting 180 ° cover / Montage 180° Kappe
+
+
+
+
+                                                                                                              31 of 41
+                                              APPLICATION SPECIFICATION
+                                                Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+3.7.1.1 Corrugated tube, PVC hose & cable tie               3.7.1.1 Wellrohr, PVC Schlauch & Kabelbinder
+        fixation                                                    Befestigung
+
+The following corrugated tube types can be used with        Folgende Wellrohrtypen können bei den Kappen
+                                                            eingesetzt werden:
+•   Polyflex Ultra Flat Wave PA6 (Schlemmer)                • Polyflex Ultra Flat Wave PA6 (Schlemmer)
+•   Fränkische Soft Wave (Fränkische)                       • Fränkische Soft Wave (Fränkische)
+
+For these, one cover shell provides two retention ribs       Eine Kappenhälfte bietet dazu zwei Rückhalterippen
+and a stop (see figures 3.7.4.2-3.7.4.3).                    und einen Anschlag. (siehe Abbildung 3.7.4.2-3.7.4.3)
+The second cover shell is designed for a cable tie fixa-     Die zweite Kappenhälfte ist für eine
+tion. In this way the wires can be fixed directly or pro-    Kabelbinderbefestigung ausgelegt. Hier können die
+tected with a PVC hose attached to the cover, see figure     Leitungen direkt oder geschützt mit einem PVC
+3.7.4.1                                                      Schlauch an der Kappe befestigt werden. (siehe Abb.
+                                                             3.7.4.1)
+Note:                                                        Hinweis:
+For 180° covers it is important that the cable exit is fully Bei den 180° Kappen ist zu beachten, daß der
+loaded with wires. If this is not the case where neces- Kabelausgang mit Leitungen ausgefüllt wird. Sollte dies
+sary a corrugated tube or cover with a smaller cable exit nicht der Fall sein, muß gegebenenfalls ein Wellrohr
+must be used.                                                oder einen Kappe mit verkleinertem Kabelausgang
+                                                             eingesetzt werden.
+Otherwise there is risk of IPX9k functional failure.         Ansonsten besteht die Gefahr das IPX9k nicht mehr
+                                                             erfüllt wird.
+
+
+                                                            Cable-tie
+                                                            Kabelbinder
+
+
+
+
+                                           Figure / Abbildung 3.7.4.1
+
+                                                     Corrugated-tube
+                                                     Wellrohr
+
+
+
+
+                                           Figure / Abbildung 3.7.4.2
+
+
+
+
+Figure / Abbildung 3.7.4.3
+
+
+                                                                                                         32 of 41
+                                                  APPLICATION SPECIFICATION
+                                                    Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+3.7.2    Dismounting                                          3.7.2   Demontage
+
+90° covers:                                       90° Kappen:
+Removal of 90° covers begins with the upper right latch.
+                                                  Die Demontage der 90° Kappe erfolgt, indem man
+The use of a simple aid or tool (e.g. a screwdriver) can
+                                                  zuerst die obere rechte Lasche mit einem Hilfsmittel
+assist this operation.                            z.B. Schraubendreher oder ähnlichem aufbiegt bis sich
+Next open the left upper latch with the same procedure.
+                                                  der Rasthaken aus der Verrastung löst. Als nächstes
+And finally keep holding the cover half open with your
+                                                  wird der linke obere Rasthaken mit der gleichen
+finger against the closing direction, and release the third
+                                                  Vorgehensweise gelöst. Abschließend hält man mit
+lower latch with a screwdriver, so the cover is opened.
+                                                  dem Finger, die Kappenhälfte mit dem Rasthaken,
+                                                  entgegen der Schließrichtung gedrückt, und biegt
+                                                  gleichzeitig mit dem Schraubendreher die dritte untere
+Now the cover can be removed from the housing see Lasche soweit auf, bis sich die Kappenhälfte ganz
+figure 3.7.1.1.                                   öffnen lässt.
+
+                                                              Nun kann die Kappe vom Gehäuse genommen werden
+                                                              (s. Abbildung 3.7.1.1).
+
+
+
+
+   1                                      2                                      3
+
+
+
+
+                                              4
+
+
+Figure / Abbildung 3.7.1.1
+Demounting 90° cover / Demontage der 90° Abdeckkappe.
+
+
+
+
+                                                                                                        33 of 41
+                                                APPLICATION SPECIFICATION
+                                                  Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems               114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme      Rev. F1
+
+
+
+
+180° covers:                                                  180° Kappen:
+Removal of the 180° cover is facilitated by holding the Die Demontage der 180° Kappe wird erleichtert, indem
+cover shell with locking latch in the closing direction, man die Kappenhälfte mit Rasthaken, mit dem Finger
+and releasing both upper and lower latches with a entgegen der Schließrichtung gedrückt hält, und
+screwdriver.                                                 gleichzeitig   die    beiden   Laschen      mit  dem
+                                                             Schraubendreher soweit nach außen biegt, bis die
+Finally release the third left locking latch by pivoting and beiden Rasthaken aus der Verrastung schnappen.
+turning the cover shell.                                     Abschließend läst sich die Kappenhälfte mit Rasthaken
+                                                             durch ein leichtes nach Innen-Neigen und Drehen aus
+Now the cover can be removed from the housing see der dritten Verrastung lösen.
+figure 3.7.2.1.                                              Nun kann die Kappe vom Gehäuse genommen werden
+                                                             (s. Abbildung 3.7.2.1).
+
+
+
+
+   1                                        2                                    3
+
+
+
+
+                                            4
+
+
+
+Figure / Abbildung 3.7.2.1
+Dismounting 180° cover / Demontage der 180° Abdeckkappe
+
+
+
+
+                                                                                                         34 of 41
+                                               APPLICATION SPECIFICATION
+                                                 Verarbeitungsspezifikation
+                   Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                   Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+3.7.3   Usage of ISO 15170/ DIN72585 Covers               3.7.3   Verwendung von ISO 15170/ DIN 72585
+        from TE Connectivity portfolio                            Kappen aus der TE Connectivity
+                                                                  Produktpalette
+
+All existing TE Connectivity covers made for ISO15170/ Alle existierenden TE Connectivity Kappen für
+DIN 72585 applications can be used for group A and B ISO15170 / DIN72585 Anwendungen können auch für
+housings.                                               Steckverbindungen der Gruppe A und B verwendet
+                                                        werden.
+These covers are freely rotatable on the housing.       Diese Kappen sind frei drehbar auf den Gehäusen.
+In the case of group A as shown in figure 3.7.3.1 there Bei Gruppe A, wie gezeigt in Abb. 3.7.3.1, entsteht
+will be a gap between the cover and housing caused by bedingt durch die Geometrie der Kappe und der
+the housing size.                                       Gehäusegröße ein Spalt.
+We recommend to use standard covers for group A (s. Wir empfehlen die Standardkappen der Gruppe A zu
+figure 3.7.3.1).                                        verwenden (s. Abbildung 3.7.3.1.).
+
+Note:                                                     Hinweis:
+Envelope space will be defined by the cover.              Die Kappe bestimmt den Bauraum.
+
+
+
+
+                    Gap
+                    Spalt
+
+
+
+
+                                                             Group B cover and group A housing
+                                                             Gruppe B Kappe mit Gruppe A Gehäuse
+
+
+
+
+                                                             Group A cover and group A housing
+                                                             Gruppe A Kappe mit Gruppe A Gehäuse
+
+
+
+                                        Figure / Abbildung 3.7.3.1
+
+
+
+
+                                                                                                      35 of 41
+                                            APPLICATION SPECIFICATION
+                                              Verarbeitungsspezifikation
+                   Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                   Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+
+
+3.8     Protection cap                                  3.8      Schutzkappen
+
+3.8.1   Socket housing mount                            3.8.1    Montage an Buchsengehäuse
+
+See chapter 3.5.1 “Connector Mating”.                   Siehe Kapitel 3.5.1 „Stecken des Steckverbinders“.
+
+
+3.8.2   Socket Housing dismount                         3.8.2    Demontage an Buchsengehäuse
+
+See chapter 3.5.2 “Connector Un-mating”.                Siehe Kapitel 3.5.2 „Lösen des Steckverbinders“.
+
+
+
+
+                                                                                                      36 of 41
+                                                APPLICATION SPECIFICATION
+                                                  Verarbeitungsspezifikation
+                     Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems               114-18756
+                     Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme      Rev. F1
+
+3.8.3       Tab Housing & Tab Header mount                   3.8.3      Montage an Flachsteckergehäusen &
+                                                                        Messerleisten
+
+For mounting of the protection cap for tab housings we       Zum     Montieren    der    Schutzkappe     auf  das
+recommend to offer the protection cap at an angle to the     Flachsteckergehäuse      empfiehlt      es sich,  die
+tab housing, so that the both latches can be bent out-       Schutzkappe schräg einzuführen, damit die beiden
+wards (s. figure 3.8.1 for tab housing) and (3.8.2 for tab   Laschen etwas nach außen gebogen werden können
+headers).                                                    (s. Abbildung 3.8.1 Flachsteckergehäuse) und
+Finally the protection cap can be pressed downwards          (Abbildung 3.8.2 Messerleisten).
+into the “locked position”.                                  Abschließend kann die Kappe durch Druck auf den
+                                                             Kappenkopf nach unten in die Endraststellung gedrückt
+Final location is indicated by an audible click.             werden.
+                                                             Das Erreichen der Endraststellung wird haptisch und
+                                                             durch ein „Klickgeräusch“ signalisiert.
+
+
+
+
+        1                                2                                  3
+
+
+
+                                                Figure / Abbildung 3.8.1
+
+
+
+
+                                     1
+
+
+
+
+            2                                                  3
+
+
+                                             Figure / Abbildung 3.8.2
+
+
+
+                                                                                                          37 of 41
+                                               APPLICATION SPECIFICATION
+                                                 Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems               114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme      Rev. F1
+
+3.8.4     Tab Housing & Tab Header dismount                 3.8.4      Demontage an Flachsteckergehäusen &
+                                                                       Messerleisten
+
+Removal of the protection cap is facilitated by pushing     Die Demontage der Schutzkappe wird dadurch
+on the right and left side with “finger and thumb” up-      erleichtert, indem Sie die Kappe links und rechts mit
+wards in the disconnection direction.                       Daumen und Finger in Demontagerichtung etwas nach
+At the same time both latches have to be bent outwards,     oben drücken, und die beiden Laschen mittels eines
+with a screwdriver, until they are unlocked.                Schraubendrehers nach außen Biegen, bis diese
+When the latches rest against the hook, you can pull out    seitlich an den Rastnocken anliegen.
+the protection cap (s. figure 3.8.3 for tab housing) and    Nun kann die Schutzkappe herausgezogen werden (s.
+(figure 3.8.4 for interface).                               Abbildung 3.8.3 Flachsteckergehäuse) und (Abbildung
+                                                            3.8.4 Messerleiste).
+
+Notice:                                                 Hinweis:
+Attention: No overstress protection available!          Achtung: Kein Überdehnschutz vorhanden!
+Overstress of the latches causes a plastic deformation. Eine Überdehnung der Laschen bei der Demontage
+                                                        führt zu einer bleibenden plastischen Verformung der
+In this case we recommend to discard the cap.           Laschen.
+                                                        In diesem Fall empfehlen wir die Schutzkappe nicht
+                                                        wieder zu verwenden.
+
+
+
+
+  1                                     2                                  3
+
+
+
+
+                                              Figure / Abbildung 3.8.3
+
+
+
+
+                             1
+
+
+
+
+      2                                                 3
+
+
+                                            Figure / Abbildung 3.8.4
+
+
+
+
+                                                                                                         38 of 41
+                                             APPLICATION SPECIFICATION
+                                               Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+3.8.5   Usage of Protection Caps on Tab                  3.8.5      Verwendung von Schutzkappen auf
+        Headers                                                     Messerleisten
+
+For tab header applications the user shall provide a vent Bei der Verwendung von Schutzkappen für
+system (s. figure 3.8.5). In this case please contact TE Messerleisten (s. Abbildung 3.8.5) ist vom Anwender
+Connectivity.                                             eine Entlüftung vorzusehen. In diesem Fall ist mit TE
+                                                          Connectivity Rücksprache zu halten.
+
+
+
+
+                                                                                         Protection cap
+                                                                                         Schutzkappe
+
+
+
+
+        Tab Header/
+        Messerleiste
+
+
+
+
+                                         Figure / Abbildung 3.8.5
+
+
+
+
+                                                                                                          39 of 41
+                                             APPLICATION SPECIFICATION
+                                               Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems               114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme      Rev. F1
+
+4.0      Packaging                                         4.0     Verpackung
+The delivery condition is bulk packaged and shipped in Der Anlieferzustand         erfolgt   als   Schüttgut   im
+a corrugated box.                                      Versandkarton.
+
+4.1      Delivery Condition                                4.1     Anlieferzustand
+Due to transport, deformation of contact housings          Transportbedingte    Kunststoffverformungen      der
+(see Fig. 4.1.1) may occur to a minor degree but are       Kontaktgehäuse (s. Abb. 4.1.1), ohne Veränderungen
+without any influence to function and characteristics if   der Kontaktkammern, sind in geringem Maße ohne
+contact cavities are not damaged.                          Auswirkung auf die Funktionsfähigkeit und Eigenschaft
+                                                           der Produkte.
+
+Streaks and brush marks on the slides and / or the sec-    Durch den Schüttguttransport verursachte Schlieren
+ondary contact lock (see Fig. 4.1.2) caused by bulk        und Abriebspuren auf den Schiebern und / oder der
+packaging, do not affect the usability of components       zweiten Kontaktsicherung (s. Abb.4.1.2), haben keinen
+and their function.                                        Einfluss auf die Verwendbarkeit der Bauteile und
+                                                           deren Funktion.
+
+
+
+
+                                           Figure / Abbildung 4.1.1
+
+
+
+
+                                           Figure / Abbildung 4.1.2
+
+                                                                                                         40 of 41
+                                             APPLICATION SPECIFICATION
+                                               Verarbeitungsspezifikation
+                    Heavy Duty Sealed Conn. Series 2-18pos. for AMP MCP* Contact Systems              114-18756
+                    Hoch beanspruchbare Steckverbinder-Serie, 2-18polig, f. AMP MCP* Kontaktsysteme     Rev. F1
+
+
+
+
+If bursts occur on sealing surfaces (see Fig. 4.1.3) we   Bei Ausbrüchen auf den Dichtoberflächen
+request for reconsignment to make a replacement at        (s. Abb. 4.1.3) bitten wir um Rücksendung, um einen
+the firm’s expenses                                       Austausch auf Kulanzbasis vornehmen zu können.
+
+
+
+
+                                        Figure / Abbildung 4.1.3
+
+
+
+
+                                                                                                       41 of 41
+

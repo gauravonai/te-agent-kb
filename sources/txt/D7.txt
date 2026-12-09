@@ -1,0 +1,1393 @@
+                                       PRODUCT SPECIFICATION                                                        108-94020
+                                         Produktspezifikation                                                      02DEC2021   Rev. E2
+
+
+
+
+                                 Heavy Duty Sealed Connector Series,
+                                          2 to 18 positions,
+                                   for AMP MCP Contact Systems
+
+
+          Hoch beanspruchbare Steckverbinder-Serie, gedichtet,
+                            2 bis 18polig,
+                    für AMP MCP Kontaktsysteme
+
+
+                                                            DR
+                                                                 D. Bischoff
+E2       SWS recommenda-          O. Wiborg     26OCT2023        12OCT2006
+         tion for 140°C appl.
+            changed (3.3)
+E1        HDSCS abbrevia-         A. Woeber     02DEC2021 CHK
+            tion removed                                                                                  TE Connectivity
+                                                             J. Granzow
+ E        Text 3.3 A voltage       S. Gilch     06OKT2017                                                 Ampèrestraße 12-14
+            changed and                                      16 OCT2006
+                                                                                                          D-64625 Bensheim
+           remarks added.                                                                                 GERMANY
+            Group D at 3.4
+                added
+ D       Remarks on page 6
+             and 7 added
+                                   S. Gilch     03MAY2016
+
+ C       Adding application                               APP                              NO                      REV         LOC
+          temp. at ice water       S. Gilch     01OCT2015
+                                                            Ch. Eberwein
+          shock test (3.5.21)
+                                                              26JAN2009                      108-94020                E2            AI
+B1                   -            D. Bischoff   22APR2013
+B                    -            J. Granzow    10FEB2012
+                                                                          Title
+                                                                                      Heavy Duty Sealed Connector Series
+              REVISION                                       PAGE
+LTR                                  APP         DATE                              Hoch beanspruchbare Steckverbinder-Serie,
+              RECORD                                        1 OF 24                               gedichtet
+
+
+
+
+Tyco Electronics Corporation                                        This specification is a controlled document.
+a TE Connectivity Ltd. Company
+                                                                                                                                  1 of 24
+Schaffhausen / CH
+                                                                     Copyright 2006 by TE Connectivity Ltd.                   ECOC EGA0
+*Trademark                                                          All rights reserved
+                                                                                                                                   Loc: Al
+| Indicates change
+                                      PRODUCT SPECIFICATION
+                                          Produktspezifikation
+                                  Heavy Duty Sealed Connector Series
+                           Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                            108-94020
+                                                                                                     Rev. E2
+
+                 CONTENTS                                                         INHALT
+
+
+1.    SCOPE                                                1.     ANWENDUNGSBEREICH
+1.1   Content                                              1.1    Inhalt
+1.2   Qualification                                        1.2    Qualifikation
+
+
+2.    APPLICABLE DOCUMENTS                                 2.     ANWENDBARE UNTERLAGEN
+2.1   TE Connectivity (TE) Documents                       2.1    TE Connectivity (TE) Unterlagen
+2.2   General Documents                                    2.2    Allgemeine Unterlagen
+
+
+3.    REQUIREMENTS                                         3.     ANFORDERUNGEN
+3.1   Design and Construction                              3.1    Entwurf und Konstruktion
+3.2   Materials                                            3.2    Werkstoffe
+3.3   Ratings                                              3.3    Technische Daten
+3.4   Performance and Test Description                     3.4    Leistungsmerkmale und Testbeschrei-
+                                                                  bung
+3.5   Requirements and Procedures                          3.5    Anforderungen und Prüfungen
+
+
+4.    QUALITY ASSURANCE PROVISIONS                         4.     QUALITÄTSSICHERUNGS-
+                                                                  MASSNAHMEN
+4.1   Qualification Testing                                4.1    Qualifikationsprüfungen
+4.2   Requalification Testing                              4.2    Requalifikationsprüfung
+4.3   Acceptance                                           4.3    Abnahme
+4.4   Quality Conformance Inspection                       4.4    Prüfung der Qualitätskonformität
+
+
+
+
+                                                                                                     2 of 24
+                                      PRODUCT SPECIFICATION
+                                          Produktspezifikation
+                                  Heavy Duty Sealed Connector Series
+                           Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                             108-94020
+                                                                                                     Rev. E2
+
+
+
+1   SCOPE                                                1    ANWENDUNGSBEREICH
+
+1.1 Content                                              1.1 Inhalt
+
+This specification covers the performance, tests and     Diese Spezifikation beschreibt die Eigenschaften,
+quality requirements of electrical heavy-duty con-       Tests     und    Qualitätsanforderungen     für    die
+nectors, 2 to 18 positions for several AMP MCP           elektrischen,         hoch          beanspruchbaren
+contacts. These connectors may be mounted direct-        Steckverbinder, 2 bis 18polig, für diverse AMP MCP
+ly to the combustion engine or to the gear box and       Kontakte      und    Schieberverriegelung.      Diese
+by that exposed high thermal and mechanical              Steckverbindungen werden z.B. direkt am
+stress.                                                  Verbrennungsmotor bzw. Getriebe eingesetzt und
+                                                         sind dadurch besonders hohen thermischen und
+                                                         dynamischen Beanspruchungen ausgesetzt.
+
+
+1.2 Qualification                                        1.2 Qualifikation
+
+When tests are performed, the following specified        Bei der Prüfung der genannten Produkte sind die
+specifications and standards shall be used. All in-      nachfolgend aufgeführten Richtlinien und Normen
+spections shall be performed using the applicable        zu verwenden. Alle Prüfungen müssen nach den
+inspection plan and product drawing.                     zugehörigen Prüfplänen und Produktzeichnungen
+                                                         durchgeführt werden.
+
+
+2   APPLICABLE DOCUMENTS                                 2    ANWENDBARE UNTERLAGEN
+
+The following documents are part of this specifica-      Die nachfolgend genannten Unterlagen, sofern
+tion to the extent specified herein. In the events of    darauf    verwiesen     wird,  sind   Teil dieser
+conflict between the requirements of this specifica-     Spezifikation. Im Falle des Widerspruches zwischen
+tion and the product drawing or of conflict between      dieser Spezifikation und der Produktzeichnung oder
+the requirements of this specification and the refe-     des Widerspruches zwischen dieser Spezifikation
+renced documents, this specification shall take          und den aufgeführten Unterlagen hat diese
+precedence.                                              Spezifikation Vorrang.
+
+
+
+
+                                                                                                     3 of 24
+                                          PRODUCT SPECIFICATION
+                                              Produktspezifikation
+                                      Heavy Duty Sealed Connector Series
+                               Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                  108-94020
+                                                                                                         Rev. E2
+
+2.1 TE Connectivity (TE) Documents                         2.1 TE Connectivity (TE) Unterlagen
+
+ A    109-1:     General Requirements for Test             A     109-1: Generelle Anforderungen für
+                 Specifications                                         Test-Spezifikationen
+
+ B Customer Drawings, Names and Part numbers               B     Kundenzeichnungen, Benennungen und
+                                                                 Teilenummern
+
+               Customer Drawings                                              Kundenzeichnungen
+
+ Product group drawing groups A-E:                         Produktgruppenzeichnung Gruppen A-E:
+     1563709 Heavy Duty Sealed Connector Series                 1563709 Hoch beanspruchbare Steckverbinder-
+                                                                        Serie, gedichtet
+
+ Single product drawings:                                  Einzelne Produktzeichnungen:
+                Drawing number = base number                                Zeichnungsnummer = Basis Nr.
+                of TE sales part number                                     der TE Verkaufsteilenummer
+
+Interface drawings:                                         Ausführungsvorschriften (AV) Schnittstelle:
+ 114-18743(-1) Interface drawing 2-3pos (Group A)          114-18743(-1) AV Schnittstelle 2-3polig     (Gruppe A)
+ 114-18739(-1) Interface drawing 4-6pos (Group B)          114-18739(-1) AV Schnittstelle 4-6polig     (Gruppe B)
+ 114-18740(-1) Interface drawing 2-8pos (Group C)          114-18740(-1) AV Schnittstelle 2-8polig     (Gruppe C)
+ 114-18807(-1) Interface drawing 8-12pos (Group D)         114-18807(-1) AV Schnittstelle 8-12pol.     (Gruppe D)
+ 114-18799(-1) Interface drawing 4-18pos (Group E)         114-18799(-1) AV Schnittstelle 4-18pol.     (Gruppe E)
+
+
+ C Product Catalogue                                           C Produktkatalog
+
+ 1654282-2 Heavy Duty Sealed Connector Series                  1654282-2 Hoch beanspruchbare Steckverbinder-
+           (for the Commercial Vehicles Industry)                        Serie, gedichtet (für die Nutzfahrzeug-
+                                                                         branche)
+
+ D    Product Specifications                                   D Produktspezifikationen
+
+     108-18716          AMP MCP 1.5K                            108-18716         AMP MCP 1.5K
+     108-18331          Tab 1,6x0,6mm                           108-18331         Flachstecker 1,6x0,6mm
+
+
+     108-18513-1        AMP MCP 2.8                             108-18513         AMP MCP 2.8
+     108-18063-1        Tab 2,8x0,8mm                           108-18063         Flachstecker 2,8x0,8mm
+
+     108-18718          AMP MCP 6.3/4.8K                        108-18718         AMP MCP 6.3/4.8K
+     108-18064-1        Tab 5,8x0,8mm                           108-18064         Flachstecker 5,8x0,8mm
+
+ E Application Specifications                                  E Verarbeitungsspezifikationen
+
+     114-18386          AMP MCP 1.5K                            114-18386         AMP MCP 1.5K
+     114-18082-1        Tab 1,6x0,6mm                           114-18082         Flachstecker 1,6x0,6mm
+
+     114-18148 -1       AMP MCP 2.8                             114-18148-1       AMP MCP 2.8
+     114-18051-1        Tab 2,8x0,8mm                           114-18051         Flachstecker 2,8x0,8mm
+
+     114-18388          AMP MCP 6.3/4.8K                        114-18388         AMP MCP 6.3/4.8K
+     114-18052          Tab 5,8x0,8mm                           114-18052         Flachstecker 5,8x0,8mm
+
+     114-18756          Heavy Duty Sealed                       114-18756         Hoch beanspruchbare
+                        Connector Series                                          Steckverbinder-Serie, gedichtet
+
+                                                                                                          4 of 24
+                                           PRODUCT SPECIFICATION
+                                               Produktspezifikation
+                                       Heavy Duty Sealed Connector Series
+                                Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                   108-94020
+                                                                                                          Rev. E2
+
+
+2.2      General Documents                                      2.2      Allgemeine Unterlagen
+
+      A IEC 60512                                                     A DIN EN 60512
+        Connectors for electronic equipment -                           Steckverbinder für elektronische
+        Tests and measurements                                          Einrichtungen - Meß- und Prüfverfahren
+        Edition 11-2001                                                 Ausgabe 11-2001
+                                                                         DIN IEC 512-2 (DIN IEC 60512-2)
+         IEC 60512-5-1/-2
+                                                                         Elektrisch-mechanische Bauelemente für
+         Current-carrying capacity tests
+                                                                         elektronische Einrichtungen - Meß- und
+         Temperature rise/derating
+                                                                         Prüfverfahren
+         Edition 2002
+                                                                         Ausgabe 05-1994 (08-1995)
+                                                                         DIN EN 60512-5-1/-2
+                                                                         Prüfungen der Strombelastbarkeit
+                                                                         Temperaturerhöhung/Strombelastbarkeit
+                                                                         Ausgabe 01-2003
+
+      B ISO 8092-2                                                    B DIN EN ISO 8092-2
+        Road vehicles connectors for on-board                           Steckverbinder für das Bordnetz von
+        electrical wiring harnesses                                     Straßenfahrzeugen
+        Edition 12-2005                                                 Ausgabe 03-2005
+      C IEC 60068                                                     C DIN EN 60068
+        Electrical engineering, basic environmen-                       Elektrotechnik, Grundlagen
+        tal testing procedures                                          Umweltprüfverfahren
+        Edition 02-1996                                                 Div. Ausgaben
+      D ISO 20653                                                     D ISO 20653
+        Road vehicles, degree of protection                             Straßenfahrzeuge, IP-Schutzarten, Schutz
+        Edition 08-2006                                                 gegen Fremdkörper, Wasser und
+                                                                        Berühren, Elektrische Ausrüstung
+                                                                        Ausgabe 08-2006
+      E BS EN 60529                                                   E DIN EN 60529
+        (will become ISO 20653)                                         (wird ISO 20653)
+        Degree of protection provided by enclo-                         Schutzarten durch Gehäuse (IP-Code)
+        sures (IP code)                                                 Ausgabe 09-2000
+        Edition 01-1992
+      F IEC 60352-2                                                   F DIN EN 60352-2
+        Solderless connections, part 2: Solderless                      Lötfreie elektrische Verbindungen; Teil 2:
+        crimped connections general require-                            Crimpverbindungen Allgemeine
+        ments, test methods and practical gui-                          Anforderungen, Prüfverfahren und
+        dance                                                           Anwendungshinweis
+        Edition 05-1990                                                 Ausgabe 09-1995
+      G ISO 16750                                                     G ISO 16750
+        Road vehicles – Environmental conditions                        Straßenfahrzeuge –
+        and testing for electrical and electronic                       Umgebungsbedingungen und Prüfungen
+        equipment                                                       von elektrischer und elektronischer
+        Edition 03-2010 (-2) / 08-2007 (-3) /                           Ausrüstung
+                04-2010 (-4)                                            Ausgabe 03-2010 (-2) / 08-2007 (-3) /
+                                                                                  04-2010 (-4)
+
+
+
+
+                                                                                                           5 of 24
+                                              PRODUCT SPECIFICATION
+                                                  Produktspezifikation
+                                          Heavy Duty Sealed Connector Series
+                                   Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                     108-94020
+                                                                                                             Rev. E2
+
+
+3.          REQUIREMENTS                                         3.       ANFORDERUNGEN
+
+3.1         Design and Construction                              3.1      Entwurf und Konstruktion
+
+            The product shall be of the design, con-                      Das Produkt muss in seiner Ausführung
+            struction and physical dimensions of the                      und seinen physikalischen Abmessungen
+            applicable product drawing.                                   der Produktzeichnung entsprechen.
+
+
+3.2         Materials                                            3.2      Werkstoffe
+
+            Details are shown in the drawings.                            Angaben hierzu sind den Zeichnungs-
+                                                                          unterlagen entnehmen.
+
+3.3         Ratings                                              3.3      Technische Daten
+      A     Voltage:                                                    A Nennspannung:
+                     up to < 60V DC                                                       bis < 60V DC
+      (Connector Mating & Un-mating under load is                      (Stecken & Lösen des Steckverbinders unter
+      not permitted)                                                   Last ist nicht zulässig)
+
+      B     Current carrying capability:                               B Strombelastbarkeit:
+
+           See derating curves in addendum of                             Siehe Deratingkurven im Anhang von Ab-
+           chapter 3.5 and in product specifications                      schnitt 3.5 und in den Produkt-Spezifika-
+           of the contact systems.                                        tionen der Kontaktsysteme.
+
+
+      C Temperature range:                                             C Temperaturbereich:
+
+           1) On terminals:                                               1) An den Kontakten:
+              See product specifications                                     Siehe Produktspezifikation
+              of the contact systems                                         der Kontaktsysteme
+
+           2) On plastic parts:                                           2) An Kunststoffteilen:
+
+             -40°C to +140°C                                                 -40°C bis +140°C
+
+             For details see the corresponding                               Details zu den entsprechenden
+             tests / qualifications                                          Prüfungen / Qualifizierungen
+             acc. to chapter 3.5. and the                                    siehe Kapitel 3.5., sowie den
+             test plan in chapter 4.1.                                       Prüfplan in Kapitel 4.1.
+
+          3) With contacts AMP MCP 1.5k and Tab                           3) Bei Kontakten AMP MCP 1.5k und
+             contact 1.6x0.6mm in connection with                            Flachsteckern 1.6x0.6mm in Verbindung
+             1.5mm² FLR we recommend as follows:                             mit 1.5mm² FLR gilt folgende
+                                                                             Empfehlung:
+
+          3a) Standard application AMP MCP 1.5k:                          3a) Standard Anwendung AMP MCP 1.5k:
+              At temperature up to 120°,                                      Bei Einsatztemperatur bis 120°C
+              single wire seal PN 2287497-1                                   Einzelleiterdichtung PN 2287497-1
+              recommended,                                                    empfohlen
+
+              Recommendation for application                                  Bei Einsatztemperaturen bis 140°C
+              temperatures up to 140°C                                        wird bei dem Drahtgrößenbereich
+              single wire seal PN 2287497-2 with                              1.5mm² ACW0219 Leitung
+              ACW0219 cable; wire size: 1.5mm²                                mit Einzelleiterdichtung PN 2287497-2
+                                                                              empfohlen.
+
+
+
+
+                                                                                                             6 of 24
+                                       PRODUCT SPECIFICATION
+                                           Produktspezifikation
+                                   Heavy Duty Sealed Connector Series
+                            Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                            108-94020
+                                                                                                   Rev. E2
+
+
+  3b) At contact TAB 1,6x0,6mm and cable                        3b) Bei Flachstecker 1.6x0.6mm und Kabel
+      FLR 1,5mm² in connection with                                 1.5mm² FLR in Verbindung mit Einzel-
+      single wire seal PN 2287497-1                                 leiterdichtung PN 2287497-1,
+      maximum temperature 120°C allowed                             beträgt die Maximaltemperatur 120°C
+
+   4) For all other wire size cross sections the                 4) Für alle anderen Leitungsquerschnitte
+      specifications of contact systems are                         gelten die Spezifikationen der Kontakt-
+      valid as well as the information from par-                    systeme und die Angaben der jeweiligen
+      ticular customer drawing                                      Kundenzeichnung
+
+
+D Degree of Protection:                                       D Schutzart:
+
+   IP67                                                          IP67
+   IP69K (with cover only / for tab housings                     IP69K (nur mit Abdeckkappe / bei Flach-
+   with flange only by observing the mounting                    steckergehäusen mit Flansch nur unter
+   instructions; for details see application                     Beachtung der Verbauvorschrift; Einzel-
+   specification 114-18756)                                      heiten dazu siehe Verarbeitungsspezi-
+                                                                 fikation 114-18756)
+
+E Durability:                                                 E Steckhäufigkeit:
+
+    Depends on the contact surface, the                          Abhängig von der Kontaktoberfläche, dem
+    counterpart and the application.                             Gegenstecker und der Anwendung.
+    See specifications of contacts (see                          Typische Werte siehe Kontaktspezifi-
+    chapter 2.1 D of this specification)                         kationen (s. Abschnitt 2.1 D dieser
+    for typical values.                                          Spezifikation).
+
+
+
+
+                                                                                                   7 of 24
+                                          PRODUCT SPECIFICATION
+                                              Produktspezifikation
+                                      Heavy Duty Sealed Connector Series
+                               Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                   108-94020
+                                                                                                       Rev. E2
+
+
+3.4   Performance and Test Description                         3.4    Leistungsmerkmale und
+                                                                      Testbeschreibung
+
+      The product is designed to meet the electri-                    Das Produkt erfüllt die in Abschnitt 3.5
+      cal, mechanical and environmental perfor-                       aufgeführten elektrischen, mechanischen
+      mance requirements specified in chapter                         und klimatischen Anforderungen. Soweit
+      3.5. All tests are performed at ambient envi-                   nicht anderes spezifiziert, sind alle
+      ronmental conditions per IEC 60512 unless                       Prüfungen unter den in der DIN EN 60512
+      otherwise specified.                                            genannten Umweltbedingungen
+                                                                      durchgeführt.
+      For groups C, D and E, some applications
+      regarding vibration depending on the used                       Für die Gruppen C, D und E sind
+      connector type are not possible (see table                      bestimmte Einsatzbereiche bzgl. Vibration
+      below / for details of the testing see chapter                  in Abhängigkeit vom verwendeten
+      3.5.10).                                                        Steckverbinder Typ nicht möglich (siehe
+                                                                      untenstehende Tabelle / Details zu den
+                                                                      Tests siehe Kapitel 3.5.10).
+
+
+
+                    GROUP                 CONNECTOR TYPE                 ENGINE / GEARBOX
+                    Gruppe                Steckverbinder-Typ              Motor / Getriebe
+
+                                   HOUSINGS WITH / Gehäuse mit
+                                   AMP MCP 6,3/4,8
+                                   WIRE-TO-BOARD/DEVICE                              X
+                                   Fester Anschluss
+                       C           HOUSINGS WITH / Gehäuse mit
+                                   AMP MCP 6,3/4,8
+                                   WIRE-TO-WIRE                                      X
+                                   Freie Kupplung
+
+                                   HOUSINGS WITH / Gehäuse mit
+                                   AMP MCP 6,3/4,8
+                                   WIRE-TO-BOARD/DEVICE                              X
+                                   Fester Anschluss
+                       D           HOUSINGS WITH / Gehäuse mit
+                                   AMP MCP 6,3/4,8
+                                   WIRE-TO-WIRE                                      X
+                                   Freie Kupplung
+
+                                   HOUSINGS WITH / Gehäuse mit
+                                   AMP MCP 6,3/4,8
+                                   WIRE-TO-BOARD/DEVICE                              X
+                                   Fester Anschluss
+                       E           HOUSINGS WITH / Gehäuse mit
+                                   AMP MCP 6,3/4,8
+                                   WIRE-TO-WIRE                                      X
+                                   Freie Kupplung
+
+
+
+                                            X = Application not possible / Einsatz nicht möglich
+
+                                                                                                       8 of 24
+                                         PRODUCT SPECIFICATION
+                                             Produktspezifikation
+                                     Heavy Duty Sealed Connector Series
+                              Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                 108-94020
+                                                                                                       Rev. E2
+
+3.5       Requirements and Procedures                        3.5 Anforderungen und Prüfungen
+
+
+      Test Description                 Requirement                             Procedure
+      Beschreibung                     Anforderung                             Prüfung
+
+                                             OPTICAL INSPECTIONS
+                                             OPTISCHE PRÜFUNGEN
+
+ 3.5.1                                Meets requirements of product         Acc. to ISO 8092-2
+                                      drawing
+ Visual and dimensional
+ examination                          Erfüllung der Anforderungen laut      Nach ISO 8092-2
+                                      Produktzeichnung
+ Sicht- und Maßprüfung
+
+
+                                       MECHANICAL INSPECTIONS
+                                       MECHANISCHE PRÜFUNGEN
+
+ 3.5.2                               Crimp extraction force is depending
+                                     on cable nominal cross section;
+ Cable retention                     see Product Specifications of
+                                     contact systems.
+ Leitungsfestsitz
+                                     Leitungsauszugskraft ist abhängig
+                                     von der Crimpgröße und Leitungs-
+                                     nennquerschnitt; siehe
+                                     Produkspezifikationen der
+                                     Kontaktsysteme.
+
+ 3.5.3                               Operating forces have to cover         Depending on number of lines
+                                     these limits in new condition:         acc. to ISO 8092-2 within 10 cycles
+ Operating force for the locking
+ slide of the Receptacle Housing                                            Polzahlabhängig gemäß ISO 8092-
+                                     Die Betätigungskräfte müssen im
+                                     Neuzustand diese Grenzwerte            2 innerhalb von 10 Zyklen
+ Betätigungskraft für den
+                                     einhalten:
+ Verriegelungsschieber des
+ Buchsengehäuses
+
+                                                 Locking     Unlocking
+                                      Group
+                                                Verriegeln Entriegeln
+                                      Gruppe
+                                                    [N]          [N]
+
+                                         A      max. 50          15-30
+
+                                         B      max. 55          15-30
+
+                                         C      max. 75          20-45
+
+                                         D      max. 80          25-60
+
+                                         E      max. 100         30-75
+
+
+
+
+                                                                                                        9 of 24
+                                          PRODUCT SPECIFICATION
+                                              Produktspezifikation
+                                      Heavy Duty Sealed Connector Series
+                               Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                  108-94020
+                                                                                                         Rev. E2
+
+
+ Test Description                       Requirement                             Procedure
+ Beschreibung                           Anforderung                             Prüfung
+
+                                     MECHANICAL INSPECTIONS (cont.)
+                                     MECHANISCHE PRÜFUNGEN (Forts.)
+
+
+3.5.4                                 First locking /                        Testing speed :          25mm/min
+                                      1. Kontaktsicherung:                   (destructive test)
+Contact retention in the
+Receptacle Housing                        AMP MCP 1.5K:     min. 40N         Prüfgeschwindigkeit:     25mm/min
+                                          AMP MCP 2.8:      min. 80N         (Zerstörungsprüfung)
+Haltekraft der Kontakte im                AMP MCP 6.3/4.8K: min. 80N
+Buchsengehäuse
+
+                                      First and secondary locking device     Acc. to ISO 8092-2:
+                                      of the connector are working at the    A constant force is applied on the
+                                      same time: /                           cable in axial direction and is held
+                                      1. und 2. Kontaktsicherung der         for 10s.
+                                      Steckverbindung sind gleichzeitig
+                                      im Einsatz:                            Nach ISO 8092-2:
+                                                                             Mit einer konstanten Kraft wird für
+                                      AMP MCP 1.5K:     F=60N (const.)       eine Dauer von 10s an der Leitung
+                                      AMP MCP 2.8:      F=80N (const.)       gezogen.
+                                      AMP MCP 6.3/4.8K: F=80N (const.)
+
+                                      No physical damage allowed.
+                                      Keine funktionsbeeinträchtigenden
+                                      Beschädigungen erlaubt.
+
+
+3.5.5                                 First locking/                         Testing speed :          25mm/min
+                                      1. Kontaktsicherung                    (destructive test)
+Contact retention in the Tab
+Housing                                   Tab 1,6x0,6mm:      40N            Prüfgeschwindigkeit:     25mm/min
+                                          Tab 2,8x0,8mm:      80N            (Zerstörungsprüfung)
+Haltekraft der Kontakte im                Tab 5,8x0,8mm:      80N
+Flachsteckergehäuse
+
+                                      First and secondary locking device     Acc. to ISO 8092-2:
+                                      of the connector are working at the    A constant force is applied on the
+                                      same time: /                           cable in axial direction and is held
+                                      1. und 2. Kontaktsicherung der         for 10s.
+                                      Steckverbindung sind gleichzeitig
+                                      im Einsatz:                            Nach ISO 8092-2:
+                                                                             Mit einer konstanten Kraft wird für
+                                      Tab 1,6x0,6mm: F=60N (const.)          eine Dauer von 10s an der Leitung
+                                      Tab 2,8x0,8mm: F=80N (const.)          gezogen.
+                                      Tab 5,8x0,8mm: F=80N (const.)
+
+                                      No physical damage allowed.
+                                      Keine funktionsbeeinträchtigenden
+                                      Beschädigungen erlaubt.
+
+
+
+
+                                                                                                         10 of 24
+                                          PRODUCT SPECIFICATION
+                                              Produktspezifikation
+                                      Heavy Duty Sealed Connector Series
+                               Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                 108-94020
+                                                                                                        Rev. E2
+
+
+  Test Description                        Requirement                                Procedure
+  Beschreibung                            Anforderung                                Prüfung
+
+                                     MECHANICAL INSPECTIONS (cont.)
+                                     MECHANISCHE PRÜFUNGEN (Forts.)
+
+3.5.6                                   The following force requirements       Tested with aged parts at room
+                                        must be fulfilled for 10 s:            temperature.
+Static load resistance of the coupled   - 250N (axial in unmating direction)
+connection                              - 150N (acting in an angle of 90       Getestet mit gealterten Teilen bei
+                                          degrees to the connecting axis)      Raumtemperatur.
+Statische Belastbarkeit der
+gekuppelten Steckverbindung             Folgende Kräfte müssen über eine
+                                        Dauer von 10 s ertragen werden:
+                                        - 250N (axial in Löserichtung)
+                                        - 150N (90° zur Steckerachse)
+
+3.5.7                                   Following force requirements about     Tested with aged parts at room
+                                        a time of 10 sec. must be fulfilled    temperature.
+Static load resistance of the free      - 350N (lying, stable positions)
+connectors                                                                     Getestet mit gealterten Teilen bei
+                                        Folgende Kraft muss über eine          Raumtemperatur.
+Statische Belastbarkeit der freien      Dauer von 10 s ertragen werden:
+Steckverbinder                          - 350N (liegend, stabile Lagen)
+
+
+3.5.8                                   No physical damage allowed.            Acc. to / nach ISO 16750-3
+                                        Keine funktionsbeeinträchtigenden
+Free fall                                                                      Single fall, 2 cycles, 1m down on
+                                        Beschädigungen erlaubt.
+                                                                               concrete floor
+Freier Fall
+                                                                               Einzelner Fall, 2 Durchgänge,
+                                                                               1m tief auf Betonboden
+
+
+3.5.9                                   No physical damage allowed.            Similar to ISO 8092-2
+                                                                               wire size: 1,0mm² (AMP MCP
+                                        Keine funktionsbeeinträchtigenden
+Drop test                                                                                 1,5K/Tab, 1,6mm),
+                                        Beschädigungen erlaubt.
+                                                                                          2,5mm² (AMP MCP2.8
+Fallprüfung                                                                               / Tab, 2.8mm);
+                                                                               wire length: 1.25m; height of wire
+                                                                               mounting: 1m;
+                                                                               height of fall: 1m;
+                                                                               cycles: 3 on steel plate
+
+                                                                               Ähnlich ISO 8092-2
+                                                                               Kabelquerschnitt: 1,0mm² (AMP
+                                                                                        MCP 1,5K/Tab, 1,6mm),
+                                                                                        2,5mm² (AMP
+                                                                                        MCP 2.8/Tab, 2.8mm);
+                                                                               Kabellänge: 1.25m; Höhe der
+                                                                               Halterung des Leitungsende:
+                                                                               1m; Fallhöhe: 1m;
+                                                                               Zyklen: 3 auf Stahlplatte
+
+
+
+
+                                                                                                        11 of 24
+                                          PRODUCT SPECIFICATION
+                                              Produktspezifikation
+                                      Heavy Duty Sealed Connector Series
+                               Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                        108-94020
+                                                                                                               Rev. E2
+
+
+ Test Description                       Requirement                           Procedure
+ Beschreibung                           Anforderung                           Prüfung
+
+                                      MECHANICAL INSPECTIONS (cont.)
+                                      MECHANISCHE PRÜFUNGEN (Forts.)
+
+3.5.10                               No physical damage of housings        Acc. to ISO 16750-3, test VI
+                                                                           (max. up to 2,5mm² wires)
+                                     and contacts, no derogation of
+Combined vibration and               function; the connection may not      Conditioning of samples
+temperature cycling                  open during the test.                 Acc. to IEC 60068-2-2, test Bc
+                                                                           Dry heat test: -40°C / 140°C, 120h each
+                                     Keine funktionsbeeinträchtigenden
+Kombinierte Schwingungs-             mechanischen Beschädigungen           Sinusoidal vibration:
+und Temperaturprüfung                der Gehäuse und Kontakte; die
+                                                                           amax = 120m/s², 94h for each of the 3 axes
+
+                                     Steckverbindung darf sich             Random vibration:
+                                     während der Prüfung nicht öffnen.     amax = 177 m/s² , 94h for each of the 3 axes
+Test VI for engine/gearbox                                                 Temperature overlay:
+applications – wire to board/        Max. short-time rise of resistance    tmin = -40°C, tmax = 140°C
+device with silver plated (= mini-   (see figure 3.5.1):                   For details see ISO-document.
+mum requirement) contacts.
+                                     Max. kurzzeitige Widerstands-         Nach ISO 16750-3, Test VI
+Test VI für Motor-/Getriebe-         erhöhung (s. Abbildung 3.5.1):        (max. bis 2,5mm² Leitungen)
+
+                                      7Ohm in max. 1µs
+Anwendung – Aggregatean-
+                                      6mOhm in max. 2µs
+schluß mit versilberten (= Min-                                            Voralterung der Muster
+destforderung) Kontakten.                                                  Gem. IEC 60068-2-2, Test Bc
+                                                                           Trockene Wärme: -40°C / 140°C, je 120h
+                                     with no repeat within 10s
+                                                                           Gleitsinus:
+                                     ohne Wiederholung innerhalb von       amax = 120m/s², 94h für jede der 3 Achsen
+Test VII for sprung masses           10s                                   Breitbandrauschen:
+(chassis applications) with tinned                                         amax = 177m/s² , 94h für jede der 3 Achsen
+(= minimum requirement) con-         No response of output-level control
+tacts.                                                                     Temperaturüberlagerung:
+                                     during and after testing; the         tmin = -40°C, tmax = 140°C
+                                     function acc. to chapter 3.5.15
+Test VII für gefederte Massen        must be ensured after testing.        Details können dem ISO-Dokument
+(Anwendungen am Fahrgestell)                                               entnommen werden.
+mit verzinnten (= Mindestfor-        Kein Ansprechen der Ausgangs-
+derung) Kontakten.                   überwachung während und nach
+                                     der Prüfung; nach dem Test muß        Acc. to ISO 16750-3, test VII
+                                     die Funktion gemäß Kapitel 3.5.15
+                                                                           Conditioning of samples
+                                     gewährleistet sein.                   Acc. to IEC 60068-2-2, test Bc
+                                                                           Dry heat test: -40°C / 120°C, 120h each
+                                     The fixing of the connector and the
+                                                                           Random vibration:
+                                     wires must be acc. to ISO 8092-2.     amax = 57,9 m/s², 32h for each of the 3 axes
+
+                                     Die Befestigung des Steckver-         Temperature overlay:
+                                                                           tmin = -40°C, tmax = 120°C
+                                     binders und der Leitungen muß
+                                     nach ISO 8092-2 erfolgen.             For details see ISO-document.
+
+                                                                           Nach ISO 16750-3, Test VII
+
+                                                                           Voralterung der Muster
+                                                                           Gem. IEC 60068-2-2, Test Bc
+                                                                           Trockene Wärme: -40°C / 120°C, je 120h
+                                                                           Breitbandrauschen:
+                                                                           amax = 57,9 m/s² , 32h für jede der 3 Achsen
+                                                                           Temperaturüberlagerung:
+                                                                           tmin = -40°C, tmax = 120°C
+                                                                           Details können dem ISO-Dokument
+                                                                           entnommen werden.
+Figure / Abbildung 3.5.1
+
+
+
+                                                                                                               12 of 24
+                                            PRODUCT SPECIFICATION
+                                                Produktspezifikation
+                                        Heavy Duty Sealed Connector Series
+                                 Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                            108-94020
+                                                                                                                      Rev. E2
+
+
+ Test Description                           Requirement                           Procedure
+ Beschreibung                               Anforderung                           Prüfung
+
+                                           MECHANICAL INSPECTIONS (cont.)
+                                           MECHANISCHE PRÜFUNGEN (Forts.)
+
+3.5.10 (cont. / Forts.)                   See page 11, except:                 Conditioning of samples
+                                                                               Acc. to IEC 60068-2-2, test Bc
+                                          Siehe Seite 11, außer:               Dry heat test: 500h / 120°C
+
+Expansion test for sprung masses          The max. permitted resistance        Resonance search
+(chassis applications) with silver        after the test is 2,5x initial re-   Frequency range 1-2000Hz
+                                          sistance. The initial permitted
+                                          resistance is  5mOhm.
+plated contacts.                                                               Swept sine peak acceleration 3g
+                                                                               Logarithmic sweep
+Erweiterter Test für gefederte                                                 Sweep rate 1 octave/min.
+Massen (Anwendungen am                    Der max. erlaubte                    Sinusoidal vibration
+Fahrgestell) mit versilberten             Übergangswiderstand nach             Sweep rate for sinusoidal vibration:
+Kontakten                                 dem Test beträgt das                 logarithmic, 1 octave/min
+                                          2,5fache vom Ausgangswert.
+                                          Der Ausgangswert muss               Test duration for swept sine vibration:
+                                                                               6 h in each direction X, Y and Z
+                                          5mOhm betragen.
+
+
+
+
+                                                                               Random vibration
+                                                                               Crest factor for random vibration:
+                                                                               3 (minimum)
+
+                                                                               Test duration for random vibration:
+                                                                               36 h in each direction X, Y and Z
+
+
+
+
+                                                                               The vibration test shall be performed with one
+                                                                               random vibration and one sinusoidal vibration
+                                                                               part, in sequence, according to test standards
+                                                                               IEC 60068-2-64 and IEC 60068-2-6, respec-
+                                                                               tively.
+                                                                               Temperature overlay:
+                                                                               tmin = -40°C, tmax = 120°C
+
+
+                                                                               Die Vibrationsprüfung wird mit einem
+                                                                               Breitbandrauschen und einem Gleitsinus in
+                                                                               Reihe durchgeführt. Je nach Test-Standard IEC
+                                                                               60068-2-64 beziehungsweise IEC 60068-2-6.
+                                                                               Temperaturüberlagerung:
+                                                                               tmin = -40°C, tmax = 120°C
+
+
+
+
+                                                                                                                      13 of 24
+                                         PRODUCT SPECIFICATION
+                                             Produktspezifikation
+                                     Heavy Duty Sealed Connector Series
+                              Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                        108-94020
+                                                                                                                      Rev. E2
+
+
+ Test Description                        Requirement                           Procedure
+ Beschreibung                            Anforderung                           Prüfung
+
+                                        MECHANICAL INSPECTIONS (cont.)
+                                        MECHANISCHE PRÜFUNGEN (Forts.)
+
+3.5.10 (cont. / Forts.)                See page 11, except:                 Conditioning of samples
+                                       Siehe Seite 11, außer:               Acc. to IEC 60068-2-2, test Bc
+                                                                            Dry heat test: 500h / 140°C
+Expansion test for engine/gearbox      The max. permitted resistance
+applications - wire to board/device    after the test is 2,5x initial re-   Resonance search
+                                       sistance. The initial permitted      Frequency range 1-2000Hz
+                                       resistance is  5mOhm.
+with silver plated (= minimum
+                                                                            Swept sine peak acceleration 3g
+requirement) contacts.                                                      Logarithmic sweep
+                                                                            Sweep rate 1 octave/min.
+Erweiteter Test für Motor-/Getriebe-   Der max. erlaubte
+Anwendung - Aggregateanschluß          Übergangswiderstand nach             Sinusoidal vibration
+mit versilberten (= Mindest-           dem Test beträgt das                 Test duration for swept sine vibration:
+forderung) Kontakten.                  2,5fache vom Ausgangswert.           10Hz to 100Hz /0.75mm;
+                                       Der Ausgangswert muss               100Hz to 500Hz / 300 m/s²
+Max. up to 2,5mm² wires /                                                   500Hz to 2000Hz / 200 m/s²,
+                                       5mOhm betragen.
+Max. bis 2,5mm² Leitungen                                                   16 h in each direction X, Y and Z
+
+                                                                            Random vibration
+                                                                            Test duration for random vibration:
+                                                                            amax = 177m/s² ,
+                                                                            94 h in each direction X, Y and Z
+
+
+                                                                                                          Frequency        PSD
+                                                                                                              Hz          (m/s2)s2
+                                                                                                                            / Hz
+                                                                                                               10            14
+                                                                                                               20            28
+                                                                                                               30            28
+                                                                                                               180          0.75
+                                                                                                               300          0.75
+                                                                                                               600           20
+                                                                                                              2000           20
+                                                                                                             r.m.s. acceleration
+                                                                                                                value 177m/s2
+
+
+
+                                                                            The vibration test shall be performed with one
+                                                                            random vibration and one sinusoidal vibration
+                                                                            part, in sequence, according to test standards
+                                                                            ISO 16750-3 (test VI) and ISO 8092-2 (class
+                                                                            C, method 1 or 2), respectively.
+                                                                            Temperature overlay:
+                                                                            tmin = -40°C, tmax = 140°C
+
+
+                                                                            Die Vibrationsprüfung wird mit einem
+                                                                            Breitbandrauschen und einem Gleitsinus in
+                                                                            Reihe durchgeführt. Je nach Test-Standard ISO
+                                                                            16750-3 (Test VI) beziehungsweise ISO 8092-2
+                                                                            (Klasse C, Aufbau 1 oder 2).
+                                                                            Temperaturüberlagerung:
+                                                                            tmin = -40°C, tmax = 140°C
+
+
+
+
+                                                                                                                      14 of 24
+                                             PRODUCT SPECIFICATION
+                                                 Produktspezifikation
+                                         Heavy Duty Sealed Connector Series
+                                  Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                     108-94020
+                                                                                                             Rev. E2
+
+
+3.5.11                                     The function acc. to chapter 3.5.15    Acc. to ISO 16750-3, 4.2.2
+                                           has to be ensured after testing.       (10 successive shocks in both
+Mechanical shock                                                                  directions each of the 3
+                                           Nach dem Test muss die Funktion
+                                                                                  perpendicular axes -> 60 shocks
+                                           gem. Kapitel 3.5.15 gewährleistet
+Schockprüfung                                                                     with course acc. to figure 3.5.2)
+                                           sein.
+                                                                                  Nach ISO 16750-3, 4.2.2
+                                                                                  (10 aufeinanderfolgende
+                                                                                  Schocks in beide Richtungen der
+                                                                                  3 senkrecht zueinander stehen-
+                                                                                  den Achsen -> 60 Schocks mit
+                                                                                  Verlauf gem. Abb. 3.5.2)
+
+
+
+
+Figure / Abbildung 3.5.2
+
+
+
+3.5.12                                     Requirements see page 11.              Conditioning of samples
+                                                                                  Acc. to IEC 60068-2-2, test Bc
+Door shock test                            Anforderungen siehe Seite 11.          Dry heat test: 500h / 85°C
+                                                                                  Random vibration with
+Tür-Schock-Test                                                                   temperature cycling
+                                                                                  10 – 10000Hz, 21,3m/s² eff
+                                                                                  3x 32h, total 96h
+                                                                                  Temp. cycling -40°C / 85°C
+                                                                                  Mechanical shock
+                                                                                  300m/s² / 6ms, 13000 shocks each
+                                                                                  direction, total 78000 shocks
+
+                                                                                  Voralterung der Muster
+                                                                                  Gemäß IEC 60068-2-2, Test Bc
+                                                                                  Trockene Wärme: 500h / 85°C
+                                                                                  Breitbandrauschen mit
+                                                                                  Temperaturüberlagerung
+                                                                                  10 – 10000Hz, 21,3m/s² eff
+                                                                                  3x 32h, in Summe 96h
+                                                                                  Temp. cycling -40°C / 85°C
+                                                                                  Mechanischer Schock
+                                                                                  300m/s² / 6ms, 13000 Schocks in
+                                                                                  jeder Richtung, in Summe 78000
+                                                                                  Schocks
+
+
+3.5.13                                     Acoustic pressure Ambient noise      Conditioning of samples
+                                           + 5dB (C) (under laboratory condi-     Acc. to IEC 60068-2-2, test Bc
+Audible click while closing the            tions)                                 Dry heat test: 500h / 140°C
+connector
+                                           Akustischer Druck Umgebungs-         Voralterung der Muster
+Akustische Rückmeldung beim
+                                           Laborbedingungen)
+                                           geräusch + 5dB (C) (unter              Gemäß IEC 60068-2-2, Test Bc
+Schließen der Steckverbindung                                                     Trockene Wärme: 500h / 140°C
+
+
+
+
+                                                                                                             15 of 24
+                                          PRODUCT SPECIFICATION
+                                              Produktspezifikation
+                                      Heavy Duty Sealed Connector Series
+                               Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                   108-94020
+                                                                                                             Rev. E2
+
+
+ Test Description                         Requirement                                Procedure
+ Beschreibung                             Anforderung                                Prüfung
+
+                                        ELECTRICAL INSPECTIONS
+                                        ELEKTRISCHE PRÜFUNGEN
+
+
+3.5.14                                  Contact temperature rise < 40K after    Acc. to DIN EN 60512-5-1 (test 5a:
+                                        1h test duration.                       temperature rise) and -2 (test 5b:
+Current carrying capacity                                                       current-carrying capacity [derating]).
+                                                                                For details see the product specifi-
+                                        Erhöhung der Kontakttemperatur <        cations of the contact systems
+Strombelastbarkeit
+                                        40K nach 1 Stunde Prüfdauer.            (chapter 2.1 D) and selected tests at
+                                                                                pages 19 et seq.
+
+                                                                                Nach DIN EN 60512-5-1 (Prüfung 5a:
+                                                                                Temperaturerhöhung) und -2
+                                                                                (Prüfung 5b: Strombelastbarkeit
+                                                                                [Derating-Kurve]).
+                                                                                Zu Einzelheiten siehe die Produkt-
+                                                                                spezifikationen der Kontaktsysteme
+                                                                                (Kapitel 2.1 D) und ausgewählte
+                                                                                Tests ab Seite 19.
+
+
+
+3.5.15                                  Proof voltage < 20mV                    Acc. to DIN EN 60512-2,
+                                        Rinit < 5mOhm (after 1. test)           test 2a
+Contact resistance
+                                        Raft. test < 10mOhm (after therm. or
+                                                          chem. stress)         Nach DIN EN 60 512-2,
+Durchgangswiderstand                                                            Prüfung 2a
+                                        Prüfspannung < 20mV
+                                        Rinit < 5mOhm (nach 1. Messung)
+                                        Rnach Test < 10mOhm (nach therm.
+                                               oder chem. Beanspruchung)
+
+
+
+3.5.16                                  Value and nature of the test voltage:   Acc. to ISO 16750-2 (4.11)
+                                        Ueff =       500V (AC)                  Temperature: 23+/-5°C
+Voltage proof (withstand voltage)                                               Humidity: 45-55%
+                                        frequency: 50 or 60Hz
+                                                                                Duration: 60s
+                                        No flash over or breakdown between
+Spannungsfestigkeit
+                                        adjacent contacts and outer contour     Nach ISO 16750-2 (4.11)
+                                        of the housing permitted.               Temperatur: 23+/-5°C
+                                                                                Luftfeuchtigkeit: 45-55%
+                                        Wert und Art der Prüfspannung:          Prüfdauer: 60s
+                                        Ueff =       500V (AC)
+                                        Frequenz: 50 oder 60Hz
+                                        Kein Durch- oder Überschlag
+                                        zwischen benachbarten Kontakten
+                                        und der Außenkontur zulässig.
+
+
+
+
+3.5.17                                  Value and nature of the test            Acc. to ISO 16750-2 (4.12)
+                                        Voltage: 500V direct voltage            Temperature: 23+/-5°C
+                                                                                Humidity: 45–55%
+Insulation resistance
+                                        Wert und Art der Prüfspannung:          Duration: 54-66s
+                                        500V Gleichspannung                     Nach ISO 16750-2 (4.12)
+Isolationswiderstand
+                                                                                Temperatur: 23+/-5°C
+                                        Riso > 107Ohm                           Luftfeuchtigkeit: 45–55%
+                                                                                Prüfdauer: 54-66s
+
+
+                                                                                                           16 of 24
+                                  PRODUCT SPECIFICATION
+                                      Produktspezifikation
+                              Heavy Duty Sealed Connector Series
+                       Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                            108-94020
+                                                                                                    Rev. E2
+
+
+ Test Description               Requirement                              Procedure
+ Beschreibung                   Anforderung                              Prüfung
+
+                              ENVIRONMENTAL INSPECTIONS
+                              UMWELTPRÜFUNGEN
+
+3.5.18                        The product requirements shall be      Acc. to IEC 60068-2-1, test Ad
+                              maintained during the test.
+Cold test                                                            Nach IEC 60068-2-1, Prüfung Ad
+                              Die Produktanforderungen müssen
+                              während des Tests erfüllt werden.          Test: 120h / -40°C
+Kälte-Test
+
+3.5.19                        Contact resistance /                   Test Ab acc. to DIN EN 60068-2-1:
+                                                                     - Storage at -50°C for 72h
+                              Rmax 2x Rini
+                              Durchgangswiderstand
+                                                                     - Functional test after electrical
+Arctic test                                                          operation in the last 3 hours of the
+                                                                     storage (Open/Close 3x from hand and
+Arktik-Test                   Opening and closing of the con-        3x with a screw driver).
+                              nector must be possible after the
+                              test.                                  Test Ab gemäß DIN EN 60068-2-1:
+                                                                     - Lagerung bei -50°C für 72h
+                                                                     - Funktionstest nach elektrischem
+                              Das Öffnen und Schließen muß
+                                                                     Betrieb in den letzten 3 Stunden der
+                              nach dem Test gewährleistet sein.      Lagerung (Öffnen/Schließen 3x von
+                                                                     Hand und 3x mit einem
+                                                                     Schraubendreher).
+
+
+3.5.20                        The product requirements shall be      Acc. to IEC 60068-2-2, test Bc
+                              maintained during the test. The test
+Dry heat test                 is concluded with functional test in   Nach IEC 60068-2-2, Prüfung Bc
+                              normal climate.
+                                                                         Tests: 120h / 140°C
+Trockene Wärme                Die Produktanforderungen müssen                    500h / 120°C
+                              während des Tests erfüllt werden.                  500h / 140°C
+                              Im Anschluß muß ein Funktionstest
+                              in Normalklima erfolgen.               Depending on the subsequent test.
+                                                                     Abhängig vom Folgetest.
+
+
+3.5.21                        Grade / Klasse:                        Acc. to ISO 20653 and
+                              -IP 67                                 IEC 529
+Degree of protection          -IP 69K
+                              (see also / siehe auch 3.3 D)          Nach ISO 20653 und
+Schutzart                                                            EN 60529
+
+                              Ice water shock test                   Acc. to / Nach ISO 16750-4, 5.4.3
+                              Connection application:
+                               Wire to wire / interface:            The application temperatures Tmax
+                                  Tmax = 140°C                       were used as a pre-aging for 120h
+                               Flange variant:                      each.
+                                  Tmax = 120°C
+                                                                     Die Anwendungstemperaturen
+                              Eiswasser-Schocktest                   Tmax wurden als Voralterung für je
+                              Anwendung:                             120h verwendet.
+                               Freie Kupplung / Schnittstelle:
+                                  Tmax = 140°C
+                               Flanschvariante:
+                                  Tmax = 120°C
+
+
+                                                                                                   17 of 24
+                                          PRODUCT SPECIFICATION
+                                              Produktspezifikation
+                                      Heavy Duty Sealed Connector Series
+                               Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                  108-94020
+                                                                                                         Rev. E2
+
+
+
+ Test Description                         Requirement                           Procedure
+ Beschreibung                             Anforderung                           Prüfung
+
+                                       ENVIRONMENTAL INSPECTIONS (cont.)
+                                       UMWELTPRÜFUNGEN (Forts.)
+
+3.5.22                                      Diesel-Fuel /                    Acc. to ISO 16750-5:
+                                             Diesel-Kraftstoff (**)
+                                      
+                                                                              Dip 5 min, let it drip off, then
+Resistance against operation                 Engine oil /                     temperature storage for 48h at 80°C
+substances                                   Mehrbereichsmotoröl
+                                      
+                                                                              [(*) at room temperature].
+                                             Hypoid-transmission fluid /
+Beständigkeit gegen                          Getriebeöl SAE 80/90
+                                      
+Betriebsstoffe                                                                Nach ISO 16750-5:
+                                             Radiator antifreeze fluid /
+                                             Kühlerfrostschutzmittel (*)      Tauchen 5 min, abtropfen lassen,
+                                      
+                                                                              dann Temperaturlagerung für 48h
+                                             Window washer antifreeze
+                                                                              bei 80°C [(*) bei Raumtemperatur].
+                                             fluid, undiluted /
+                                             Handelsüblicher Waschwas-
+                                             sergefrierschutz, unverdünnt
+                                            Spirit, undiluted / Spiritus,
+                                             unverdünnt (*)
+                                            Brake fluid / Bremsflüssigkeit
+                                            AdBlue (NOx-Reduktionsmittel,
+                                             acc. to / nach DIN 700070)
+                                            Cold cleaner, undiluted /
+                                             Handelsüblicher Kaltreiniger,
+                                             unverdünnt (*)
+
+
+                                      There shall be no changes that
+                                      could impair normal performance,
+                                      marking and labelling shall remain
+                                      visible and legible.
+
+
+                                      (**)
+                                      Diesel-Fuel / Diesel-Kraftstoff:
+                                      Silicone seals swell and may cause
+                                      excessive mating/unmating forces.
+                                      The use of tab housings with flange
+                                      is not permitted.
+                                      Silikondichtungen quellen und
+                                      können höhere Steck-/Lösekräfte
+                                      verursachen. Der Einsatz von
+                                      Flachsteckergehäusen mit Flansch
+                                      ist nicht zulässig.
+
+
+
+
+                                                                                                         18 of 24
+                                          PRODUCT SPECIFICATION
+                                              Produktspezifikation
+                                      Heavy Duty Sealed Connector Series
+                               Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                  108-94020
+                                                                                                         Rev. E2
+
+
+ Test Description                       Requirement                            Procedure
+ Beschreibung                           Anforderung                            Prüfung
+
+                                      ENVIRONMENTAL INSPECTIONS (cont.)
+                                      UMWELTPRÜFUNGEN (Forts.)
+
+
+3.5.23                                No visible corrosion; light changes    Not tested separately; see Product
+                                      of colour will be left out of          Specifications of contact systems.
+Humidity, Salt fog, Exhaust fumes,    consideration.
+Industrial atmosphere                 Mechanical and electrical features
+                                      ensured after testing.                 Nicht separat getestet; siehe
+Luftfeuchtigkeit, Salznebel,                                                 Produktspezifikationen der
+                                      Keine Korrosionserscheinungen
+Abgase, Industrieklima                                                       Kontaktsysteme.
+                                      sichtbar; leichte Verfärbungen
+                                      bleiben unberücksichtigt.
+                                      Mechanische und elektrische
+                                      Eigenschaften auch nach Tests
+                                      gewährleistet.
+
+
+
+3.5.24                                Test severity / Prüfschärfe:           Acc. to FMVSS 302
+                                                                             Nach FMVSS 302
+Flammability test                     UL 94 V0
+                                                                             See material data sheet
+Entflammbarkeit                       Covers for Group B only: / Kappen      Siehe Materialdatenblatt
+                                      für Gruppe B nur: HB
+
+
+3.5.25                                It shall be not possible to mate two   1. Housings with different codings
+                                      connectors in any false position.         are mated in mating direction.
+Connector coding and polarization     Electrical connection shall be         2. Housings with the same coding
+                                      prevented before coding or                are turned 180° to each other.
+Steckverbinder Kodierung und          polarization is engaged.
+Polarisierung                                                                A force of 200N is applied on the
+                                                                             housing in axial direction.
+                                                                             Testing speed: 25mm/min
+                                      Es darf nicht möglich sein, zwei
+                                      Stecker in eine falsche Position zu
+                                      stecken. Der elektrische Kontakt       1. Gehäuse mit unterschiedlichen
+                                      ist zu verhindern, bevor die              Kodierungen in Steckrichtung
+                                      Kodierung oder Polarisation in            stecken.
+                                      Eingriff kommt.                        2. Gehäuse mit gleichen
+                                                                                Kodierungen um 180° gedreht
+                                                                                stecken.
+
+                                                                             Die Gehäuse werden mit einer
+                                                                             Kraft von 200N belastet.
+                                                                             Prüfgeschwindigkeit: 25mm/min
+
+
+
+
+                                                                                                         19 of 24
+                                    PRODUCT SPECIFICATION
+                                        Produktspezifikation
+                                Heavy Duty Sealed Connector Series
+                         Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                      108-94020
+                                                                                             Rev. E2
+
+Appendix / Anlage: Derating curves
+
+
+
+
+Fig. / Abb. 3.5.3: Coupling, 4pos., tinned contacts / 4polige Kupplung mit verzinnten Kontakten
+
+                                                                                            20 of 24
+                                     PRODUCT SPECIFICATION
+                                         Produktspezifikation
+                                 Heavy Duty Sealed Connector Series
+                          Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                        108-94020
+                                                                                               Rev. E2
+
+
+
+
+Fig. / Abb. 3.5.4: Coupling, 4pos., silver plated contacts / 4pol. Kupplung mit versilberten Kontakten
+
+                                                                                              21 of 24
+                                     PRODUCT SPECIFICATION
+                                         Produktspezifikation
+                                 Heavy Duty Sealed Connector Series
+                          Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                     108-94020
+                                                                                         Rev. E2
+
+
+
+
+Fig. / Abb. 3.5.5: Coupling, 2pos., AMP MCP 6,3/4,8, with silver plated contacts /
+                     2pol. AMP MCP 6,3/4,8 Kupplung mit versilberten Kontakten
+
+                                                                                         22 of 24
+                                          PRODUCT SPECIFICATION
+                                              Produktspezifikation
+                                      Heavy Duty Sealed Connector Series
+                               Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                     108-94020
+                                                                                                            Rev. E2
+
+4.      QUALITY ASSURANCE PROVISIONS                                4.     QUALITÄTSSICHERUNGS-
+                                                                           MASSNAHMEN
+
+4.1 Qualification Testing                                           4.1    Qualifikationsprüfungen
+
+Sample Selection:                                                   Auswahl der Prüflinge:
+The samples shall be prepared in accordance with                    Die Prüflinge müssen den
+product drawings. They shall be selected at random                  Zeichnungsunterlagen entsprechen. Sie sind
+from current production.                                            der laufenden Produktion zufällig zu
+                                                                    entnehmen.
+Test groups consist of:                                             Die Prüfgruppen beinhalten:
+
+
+ Nr.                             Test                      TG1      TG2     TG3     TG4     TG5     TG6    TG7     TG8
+3.5.1    Visual examination                                1, 8     1, 4    1, 8    1, 3,   1, 3,   1, 3   1, 3,   1, 7
+         Sichtprüfung                                                                 5      5              5
+3.5.3    Operating force for the slide                                                                      4
+         Betätigungskraft für den Schieber
+3.5.4    Contact retention in housing                                                       4a
+3.5.5    Haltekraft der Kontakte im Gehäuse
+3.5.6    Static load resistance of the connection                                           4b
+3.5.7    Stat. Belastbarkeit der Steckverbindung
+3.5.8    Free fall                                                                   2
+         Freier Fall
+3.5.9    Drop test                                                                   4
+         Fallprüfung
+3.5.10   Combined vibration and temperature cycling          5
+         Kombinierte Schwingungs- u. Temperaturprüfung
+3.5.11   Mechanical shock                                    6
+         Schockprüfung
+3.5.14   Current-carrying capability                                        3, 6
+         Strombelastbarkeit
+3.5.15   Contact resistance                                 2, 4,           2, 5,
+         Durchgangswiderstand                                7               7
+3.5.16   Voltage proof (withstand voltage)                                                                         3, 6
+         Spannungsfestigkeit
+3.5.17   Insulation resistance                                                                                     2, 5
+         Isolationswiderstand
+3.5.18   Pre-ageing (cold and dry heat)                      3      2(*)     4               2                      4
+3.5.20   Voralterung (Kälte und trockene Wärme)
+3.5.21   Degree of protection                                        3
+         Schutzart
+3.5.22   Resistance against operating substances                                                     2
+         Beständigkeit gegen Betriebsstoffe
+3.5.25   Connector coding and polarization                                                                  2
+         Steckverbinder Kodierung und Polarisierung
+
+
+(*) Test with and without pre-ageing (3.5.18 / 3.5.20)
+The numbers indicate the sequence of testing.
+Die Nummern beschreiben die Testreihenfolge.
+
+
+
+
+                                                                                                            23 of 24
+                                            PRODUCT SPECIFICATION
+                                                Produktspezifikation
+                                        Heavy Duty Sealed Connector Series
+                                 Hoch beanspruchbare Steckverbinder-Serie, gedichtet
+                                                                                                  108-94020
+                                                                                                         Rev. E2
+
+4.2 Requalification Testing                                      4.2   Requalifikationsprüfung
+
+    If changes significantly affecting form, fit or                    Falls signifikante, die vereinbarten
+    function are made to the product or to the                         Eigenschaften berührende Änderungen
+    manufacturing process, product assurance                           der Form, Ausstattung oder Funktion des
+    shall coordinate requalification testing, con-                     Produktes oder dessen
+    sisting of all or part of the original testing se-                 Herstellungsverfahrens vorgenommen
+    quence as determined by development /                              wurden, wird die zuständige
+    product, quality and reliability engineering.                      Entwicklungsabteilung einen
+                                                                       Requalifikationstest koordinieren.
+                                                                       Dieser besteht aus einem Teil oder den
+                                                                       gesamten ursprünglichen Prüfgruppen, je
+                                                                       nach Festlegung durch die Entwicklungs-
+                                                                       und Qualitätssicherungsabteilung.
+
+4.3 Acceptance                                                   4.3   Abnahme
+
+    Acceptance is based on verification that the                       Die Abnahme basiert auf dem Nachweis,
+    product meets the requirements of Paragraph                        daß das Produkt den Anforderungen nach
+    3.5. Failures attributed to equipment, test                        Abschnitt 3.5 genügt. Abweichungen, die
+    setup or operator deficiencies shall not dis-                      auf Meßgeräte, Meßanordnungen oder
+    qualify the product. When failure occurs cor-                      Bedienungsmängel zurückzuführen sind,
+    rective actions shall be taken and samples                         dürfen nicht zum Entzug der Qualifikation
+    resubmitted for qualification. Testing to                          führen. Tritt eine Abweichung auf, müssen
+    confirm corrective actions is required before                      korrigierende Maßnahmen ergriffen
+    resubmittal.                                                       werden und die Qualifikation ist erneut
+                                                                       nachzuweisen. Vor dieser Requalifikation
+                                                                       ist durch entsprechende Prüfungen der
+                                                                       Erfolg der Korrekturmaßnahmen zu
+                                                                       bestätigen.
+
+4.4 Quality Conformance Inspection                               4.4   Prüfung der Qualitätskonformität
+
+    The applicable quality inspection plan will                        Die Konformitätsprüfung erfolgt nach dem
+    specify the sampling acceptable quality level                      zugehörigen Qualitätsinspektionsplan, der
+    to be used. Dimensional and functional re-                         die annehmbare Qualitätsgrenzlage nach
+    quirements shall be in accordance with the                         dem Stichprobenumfang festlegt.
+    applicable product drawing and this specifica-                     Maßliche und funktionelle Anforderungen
+    tion.                                                              müssen mit den Produktzeichnungen und
+                                                                       dieser Spezifikation übereinstimmen.
+
+
+
+
+                                                                                                         24 of 24
+

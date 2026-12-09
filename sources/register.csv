@@ -1,0 +1,14 @@
+id,doc_no,rev,date,type,pages,rank,original_file,md5,bytes,title
+D1,ict-hdscs-cat-a4-1-1773971-7-en,06-2021,2021-06,catalogue,32,3,ENG_CS_ict-hdscs-cat-a4-1-1773971-7-en_A.pdf,02f40550e345d16bfabc95ee8cc41c6a,6147863,Heavy Duty Sealed Connector Series (catalogue)
+D2,1-1773971-7,02/19 Original,2019-02,catalogue,32,3,ENG_DS_1-1773971-7_A.pdf,dc80871e5d891041119df97df6163276,10785092,HDSCS Connector Series (catalogue)
+D3,TS-ICT-CONSEL,06/16 Original,2016-06,catalogue,164,3,ENG_DS_1-1773962-8_A.pdf,25176de8c19aeae2a77f4e9aabac2845,5556112,ICT Connector Selector (multi-series)
+D4,TS-ICT-T&CCAT,08/15 Original,2015-08,catalogue,256,3,ENG_DS_1-1773950-7_A.pdf,85d523eb56d90e86c7636c2dca3f7d70,18919834,ICT Terminals and Connectors catalogue (multi-series)
+D5,1564514,J5,2022-03-16,customer_drawing,1,2,ENG_CD_1564514_J5.pdf,544b6865ecae1a891b78dda521b3bd7e,584017,"Customer drawing 10pos AMP MCP 2.8/1.5K receptacle housing assy, group D"
+D6,114-18756,F1,2021-12-02,application_spec,41,2,ENG_SS_114-18756_F1.pdf,032c492ce87a233cf0383888140561c9,3403040,Application spec HDSCS 2-18 pos for AMP MCP
+D7,108-94020,E2,2023-10-26,product_spec,24,1,ENG_SS_108-94020_E2.pdf,e208711e93669a4025d16a15f1946ca9,841264,Product spec HDSCS 2-18 pos for AMP MCP
+D8,1563709,C15,2024-06-21,group_drawing,3,2,ENG_CD_1563709_C15.pdf,12234fb1180dbbf26066dc608a6e05de,12418624,"Product group drawing HDSCS (groups MINI, A-E)"
+D9,1307998-3,Revised 7-2011,2011-07,catalogue,188,3,1307998-3-amp-mcp-interconnection-system.pdf,90417fa9eb61344374017a0ab358b207,16083323,"AMP MCP Interconnection System catalogue (automotive, multi-series)"
+D10,1564518,J4,2022-03-21,customer_drawing,1,2,ENG_CD_1564518_J4.pdf,ad71a2aebb1aaae2442356078a1c8117,972060,"Customer drawing 10pos tab housing assy with flange, TAB 2.8x0.8/1.6x0.6, group D"
+D11,ict-hdscs-cat-a4-en (1-1773971-7),03-2026,2026-03,catalogue,38,3,ict-hdscs-cat-a4-en.pdf,d43f442dd3be90f6ebe068228562cdca,11672393,"Heavy Duty Sealed Connector Series catalogue (adds MCON 1.2, MINI, PCB headers, current splitter, potential distributors)"
+D12,1563110,G2,2017-11-28,customer_drawing,1,2,ENG_CD_1563110_G2.pdf,be2817aaf87f7f4adf886846e315a049,517645,Customer drawing cover 90° HDSCS group D
+D13,1563111,G2,2016-08-11,customer_drawing,1,2,ENG_CD_1563111_G2.pdf,db1c8094cf179165b09807288b2f5892,500442,Customer drawing cover 180° HDSCS group D
